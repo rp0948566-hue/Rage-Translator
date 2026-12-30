@@ -1,0 +1,28 @@
+FE
+======================================================================
+ERROR: test_registry_parity (__main__.Profiles.test_registry_parity)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/5333bf068c3d/candidate/tests/test_profiles.py", line 19, in test_registry_parity
+    raw=(ROOT/"src/formats.rs").read_text()
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/pathlib.py", line 1027, in read_text
+    with self.open(mode='r', encoding=encoding, errors=errors) as f:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/pathlib.py", line 1013, in open
+    return io.open(self, mode, buffering, encoding, errors, newline)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/workspace/scratch/5333bf068c3d/candidate/src/formats.rs'
+
+======================================================================
+FAIL: test_known_platforms (__main__.Profiles.test_known_platforms)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/5333bf068c3d/candidate/tests/test_profiles.py", line 26, in test_known_platforms
+    self.assertTrue({"Plain","General","ChatGPT","Claude","Gemini","Cursor","Claude Code","Codex","GitHub Copilot","Windsurf","Perplexity"}<=PROFILES)
+AssertionError: False is not true
+
+----------------------------------------------------------------------
+Ran 2 tests in 0.002s
+
+FAILED (failures=1, errors=1)

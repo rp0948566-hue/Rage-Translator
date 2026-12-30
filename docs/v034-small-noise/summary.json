@@ -1,0 +1,158 @@
+{
+  "dataset": "LibriSpeech test-clean, CC BY 4.0, https://openslr.org/12",
+  "selection": "first distinct speakers in stable SHA-256 order rage-noise-v1, 2-6s; no result-based selection",
+  "model": "small-q5_1",
+  "paired": true,
+  "groups": [
+    [
+      "6930-76324-0024",
+      "clean"
+    ],
+    [
+      "6930-76324-0024",
+      "white_5db"
+    ],
+    [
+      "6930-76324-0024",
+      "fan_0db"
+    ],
+    [
+      "4446-2275-0026",
+      "clean"
+    ],
+    [
+      "4446-2275-0026",
+      "white_5db"
+    ],
+    [
+      "4446-2275-0026",
+      "fan_0db"
+    ],
+    [
+      "61-70968-0016",
+      "clean"
+    ],
+    [
+      "61-70968-0016",
+      "white_5db"
+    ],
+    [
+      "61-70968-0016",
+      "fan_0db"
+    ],
+    [
+      "4507-16021-0046",
+      "clean"
+    ],
+    [
+      "4507-16021-0046",
+      "white_5db"
+    ],
+    [
+      "4507-16021-0046",
+      "fan_0db"
+    ],
+    [
+      "1580-141084-0016",
+      "clean"
+    ],
+    [
+      "1580-141084-0016",
+      "white_5db"
+    ],
+    [
+      "1580-141084-0016",
+      "fan_0db"
+    ],
+    [
+      "6829-68769-0007",
+      "clean"
+    ],
+    [
+      "6829-68769-0007",
+      "white_5db"
+    ],
+    [
+      "6829-68769-0007",
+      "fan_0db"
+    ],
+    [
+      "8455-210777-0048",
+      "clean"
+    ],
+    [
+      "8455-210777-0048",
+      "white_5db"
+    ],
+    [
+      "8455-210777-0048",
+      "fan_0db"
+    ],
+    [
+      "672-122797-0009",
+      "clean"
+    ],
+    [
+      "672-122797-0009",
+      "white_5db"
+    ],
+    [
+      "672-122797-0009",
+      "fan_0db"
+    ]
+  ],
+  "results": {
+    "raw": {
+      "clean": {
+        "word_errors": 3,
+        "reference_words": 105,
+        "wer": 0.02857142857142857,
+        "accepted": 8,
+        "total": 8,
+        "median_seconds": 9.988917255499985
+      },
+      "white_5db": {
+        "word_errors": 13,
+        "reference_words": 105,
+        "wer": 0.12380952380952381,
+        "accepted": 8,
+        "total": 8,
+        "median_seconds": 8.872502193499997
+      },
+      "fan_0db": {
+        "word_errors": 5,
+        "reference_words": 105,
+        "wer": 0.047619047619047616,
+        "accepted": 8,
+        "total": 8,
+        "median_seconds": 8.758827580499997
+      }
+    },
+    "denoise": {
+      "clean": {
+        "word_errors": 3,
+        "reference_words": 105,
+        "wer": 0.02857142857142857,
+        "accepted": 8,
+        "total": 8,
+        "median_seconds": 8.719964238500012
+      },
+      "white_5db": {
+        "word_errors": 13,
+        "reference_words": 105,
+        "wer": 0.12380952380952381,
+        "accepted": 8,
+        "total": 8,
+        "median_seconds": 8.05914870099997
+      },
+      "fan_0db": {
+        "word_errors": 5,
+        "reference_words": 105,
+        "wer": 0.047619047619047616,
+        "accepted": 8,
+        "total": 8,
+        "median_seconds": 8.180798699500002
+      }
+    }
+  }
+}

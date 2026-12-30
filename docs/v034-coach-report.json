@@ -1,0 +1,1414 @@
+{
+  "train_rows": 864,
+  "holdout_rows": 72,
+  "passed": 66,
+  "per_label": {
+    "none": {
+      "passed": 12,
+      "total": 12
+    },
+    "repro": {
+      "passed": 12,
+      "total": 12
+    },
+    "scope": {
+      "passed": 8,
+      "total": 12
+    },
+    "reference": {
+      "passed": 10,
+      "total": 12
+    },
+    "verification": {
+      "passed": 12,
+      "total": 12
+    },
+    "risk": {
+      "passed": 12,
+      "total": 12
+    }
+  },
+  "advisory_margin_threshold": 6144,
+  "accepted": 52,
+  "accepted_correct": 52,
+  "cases": [
+    {
+      "family": "holdout-none-0",
+      "expected": "none",
+      "predicted": "none",
+      "margin": 11677,
+      "passed": true
+    },
+    {
+      "family": "holdout-none-0",
+      "expected": "none",
+      "predicted": "none",
+      "margin": 12802,
+      "passed": true
+    },
+    {
+      "family": "holdout-none-0",
+      "expected": "none",
+      "predicted": "none",
+      "margin": 14304,
+      "passed": true
+    },
+    {
+      "family": "holdout-none-0",
+      "expected": "none",
+      "predicted": "none",
+      "margin": 14413,
+      "passed": true
+    },
+    {
+      "family": "holdout-none-1",
+      "expected": "none",
+      "predicted": "none",
+      "margin": 3325,
+      "passed": true
+    },
+    {
+      "family": "holdout-none-1",
+      "expected": "none",
+      "predicted": "none",
+      "margin": 4450,
+      "passed": true
+    },
+    {
+      "family": "holdout-none-1",
+      "expected": "none",
+      "predicted": "none",
+      "margin": 5952,
+      "passed": true
+    },
+    {
+      "family": "holdout-none-1",
+      "expected": "none",
+      "predicted": "none",
+      "margin": 9289,
+      "passed": true
+    },
+    {
+      "family": "holdout-none-2",
+      "expected": "none",
+      "predicted": "none",
+      "margin": 12317,
+      "passed": true
+    },
+    {
+      "family": "holdout-none-2",
+      "expected": "none",
+      "predicted": "none",
+      "margin": 13442,
+      "passed": true
+    },
+    {
+      "family": "holdout-none-2",
+      "expected": "none",
+      "predicted": "none",
+      "margin": 14944,
+      "passed": true
+    },
+    {
+      "family": "holdout-none-2",
+      "expected": "none",
+      "predicted": "none",
+      "margin": 18281,
+      "passed": true
+    },
+    {
+      "family": "holdout-repro-0",
+      "expected": "repro",
+      "predicted": "repro",
+      "margin": 10233,
+      "passed": true
+    },
+    {
+      "family": "holdout-repro-0",
+      "expected": "repro",
+      "predicted": "repro",
+      "margin": 9817,
+      "passed": true
+    },
+    {
+      "family": "holdout-repro-0",
+      "expected": "repro",
+      "predicted": "repro",
+      "margin": 7606,
+      "passed": true
+    },
+    {
+      "family": "holdout-repro-0",
+      "expected": "repro",
+      "predicted": "repro",
+      "margin": 6896,
+      "passed": true
+    },
+    {
+      "family": "holdout-repro-1",
+      "expected": "repro",
+      "predicted": "repro",
+      "margin": 6111,
+      "passed": true
+    },
+    {
+      "family": "holdout-repro-1",
+      "expected": "repro",
+      "predicted": "repro",
+      "margin": 4503,
+      "passed": true
+    },
+    {
+      "family": "holdout-repro-1",
+      "expected": "repro",
+      "predicted": "repro",
+      "margin": 3711,
+      "passed": true
+    },
+    {
+      "family": "holdout-repro-1",
+      "expected": "repro",
+      "predicted": "repro",
+      "margin": 375,
+      "passed": true
+    },
+    {
+      "family": "holdout-repro-2",
+      "expected": "repro",
+      "predicted": "repro",
+      "margin": 20071,
+      "passed": true
+    },
+    {
+      "family": "holdout-repro-2",
+      "expected": "repro",
+      "predicted": "repro",
+      "margin": 19655,
+      "passed": true
+    },
+    {
+      "family": "holdout-repro-2",
+      "expected": "repro",
+      "predicted": "repro",
+      "margin": 17444,
+      "passed": true
+    },
+    {
+      "family": "holdout-repro-2",
+      "expected": "repro",
+      "predicted": "repro",
+      "margin": 16734,
+      "passed": true
+    },
+    {
+      "family": "holdout-scope-0",
+      "expected": "scope",
+      "predicted": "reference",
+      "margin": 155,
+      "passed": false
+    },
+    {
+      "family": "holdout-scope-0",
+      "expected": "scope",
+      "predicted": "reference",
+      "margin": 155,
+      "passed": false
+    },
+    {
+      "family": "holdout-scope-0",
+      "expected": "scope",
+      "predicted": "reference",
+      "margin": 571,
+      "passed": false
+    },
+    {
+      "family": "holdout-scope-0",
+      "expected": "scope",
+      "predicted": "none",
+      "margin": 536,
+      "passed": false
+    },
+    {
+      "family": "holdout-scope-1",
+      "expected": "scope",
+      "predicted": "scope",
+      "margin": 4617,
+      "passed": true
+    },
+    {
+      "family": "holdout-scope-1",
+      "expected": "scope",
+      "predicted": "scope",
+      "margin": 4617,
+      "passed": true
+    },
+    {
+      "family": "holdout-scope-1",
+      "expected": "scope",
+      "predicted": "scope",
+      "margin": 4617,
+      "passed": true
+    },
+    {
+      "family": "holdout-scope-1",
+      "expected": "scope",
+      "predicted": "scope",
+      "margin": 4615,
+      "passed": true
+    },
+    {
+      "family": "holdout-scope-2",
+      "expected": "scope",
+      "predicted": "scope",
+      "margin": 7620,
+      "passed": true
+    },
+    {
+      "family": "holdout-scope-2",
+      "expected": "scope",
+      "predicted": "scope",
+      "margin": 8200,
+      "passed": true
+    },
+    {
+      "family": "holdout-scope-2",
+      "expected": "scope",
+      "predicted": "scope",
+      "margin": 6698,
+      "passed": true
+    },
+    {
+      "family": "holdout-scope-2",
+      "expected": "scope",
+      "predicted": "scope",
+      "margin": 5988,
+      "passed": true
+    },
+    {
+      "family": "holdout-reference-0",
+      "expected": "reference",
+      "predicted": "reference",
+      "margin": 3195,
+      "passed": true
+    },
+    {
+      "family": "holdout-reference-0",
+      "expected": "reference",
+      "predicted": "reference",
+      "margin": 3930,
+      "passed": true
+    },
+    {
+      "family": "holdout-reference-0",
+      "expected": "reference",
+      "predicted": "none",
+      "margin": 198,
+      "passed": false
+    },
+    {
+      "family": "holdout-reference-0",
+      "expected": "reference",
+      "predicted": "none",
+      "margin": 199,
+      "passed": false
+    },
+    {
+      "family": "holdout-reference-1",
+      "expected": "reference",
+      "predicted": "reference",
+      "margin": 24046,
+      "passed": true
+    },
+    {
+      "family": "holdout-reference-1",
+      "expected": "reference",
+      "predicted": "reference",
+      "margin": 21917,
+      "passed": true
+    },
+    {
+      "family": "holdout-reference-1",
+      "expected": "reference",
+      "predicted": "reference",
+      "margin": 24046,
+      "passed": true
+    },
+    {
+      "family": "holdout-reference-1",
+      "expected": "reference",
+      "predicted": "reference",
+      "margin": 24756,
+      "passed": true
+    },
+    {
+      "family": "holdout-reference-2",
+      "expected": "reference",
+      "predicted": "reference",
+      "margin": 17220,
+      "passed": true
+    },
+    {
+      "family": "holdout-reference-2",
+      "expected": "reference",
+      "predicted": "reference",
+      "margin": 17636,
+      "passed": true
+    },
+    {
+      "family": "holdout-reference-2",
+      "expected": "reference",
+      "predicted": "reference",
+      "margin": 18744,
+      "passed": true
+    },
+    {
+      "family": "holdout-reference-2",
+      "expected": "reference",
+      "predicted": "reference",
+      "margin": 17930,
+      "passed": true
+    },
+    {
+      "family": "holdout-verification-0",
+      "expected": "verification",
+      "predicted": "verification",
+      "margin": 33498,
+      "passed": true
+    },
+    {
+      "family": "holdout-verification-0",
+      "expected": "verification",
+      "predicted": "verification",
+      "margin": 34918,
+      "passed": true
+    },
+    {
+      "family": "holdout-verification-0",
+      "expected": "verification",
+      "predicted": "verification",
+      "margin": 37249,
+      "passed": true
+    },
+    {
+      "family": "holdout-verification-0",
+      "expected": "verification",
+      "predicted": "verification",
+      "margin": 36124,
+      "passed": true
+    },
+    {
+      "family": "holdout-verification-1",
+      "expected": "verification",
+      "predicted": "verification",
+      "margin": 21496,
+      "passed": true
+    },
+    {
+      "family": "holdout-verification-1",
+      "expected": "verification",
+      "predicted": "verification",
+      "margin": 22206,
+      "passed": true
+    },
+    {
+      "family": "holdout-verification-1",
+      "expected": "verification",
+      "predicted": "verification",
+      "margin": 22621,
+      "passed": true
+    },
+    {
+      "family": "holdout-verification-1",
+      "expected": "verification",
+      "predicted": "verification",
+      "margin": 20787,
+      "passed": true
+    },
+    {
+      "family": "holdout-verification-2",
+      "expected": "verification",
+      "predicted": "verification",
+      "margin": 9139,
+      "passed": true
+    },
+    {
+      "family": "holdout-verification-2",
+      "expected": "verification",
+      "predicted": "verification",
+      "margin": 10163,
+      "passed": true
+    },
+    {
+      "family": "holdout-verification-2",
+      "expected": "verification",
+      "predicted": "verification",
+      "margin": 10264,
+      "passed": true
+    },
+    {
+      "family": "holdout-verification-2",
+      "expected": "verification",
+      "predicted": "verification",
+      "margin": 9139,
+      "passed": true
+    },
+    {
+      "family": "holdout-risk-0",
+      "expected": "risk",
+      "predicted": "risk",
+      "margin": 18532,
+      "passed": true
+    },
+    {
+      "family": "holdout-risk-0",
+      "expected": "risk",
+      "predicted": "risk",
+      "margin": 16025,
+      "passed": true
+    },
+    {
+      "family": "holdout-risk-0",
+      "expected": "risk",
+      "predicted": "risk",
+      "margin": 16652,
+      "passed": true
+    },
+    {
+      "family": "holdout-risk-0",
+      "expected": "risk",
+      "predicted": "risk",
+      "margin": 15233,
+      "passed": true
+    },
+    {
+      "family": "holdout-risk-1",
+      "expected": "risk",
+      "predicted": "risk",
+      "margin": 34189,
+      "passed": true
+    },
+    {
+      "family": "holdout-risk-1",
+      "expected": "risk",
+      "predicted": "risk",
+      "margin": 33480,
+      "passed": true
+    },
+    {
+      "family": "holdout-risk-1",
+      "expected": "risk",
+      "predicted": "risk",
+      "margin": 34898,
+      "passed": true
+    },
+    {
+      "family": "holdout-risk-1",
+      "expected": "risk",
+      "predicted": "risk",
+      "margin": 34189,
+      "passed": true
+    },
+    {
+      "family": "holdout-risk-2",
+      "expected": "risk",
+      "predicted": "risk",
+      "margin": 45499,
+      "passed": true
+    },
+    {
+      "family": "holdout-risk-2",
+      "expected": "risk",
+      "predicted": "risk",
+      "margin": 45499,
+      "passed": true
+    },
+    {
+      "family": "holdout-risk-2",
+      "expected": "risk",
+      "predicted": "risk",
+      "margin": 45499,
+      "passed": true
+    },
+    {
+      "family": "holdout-risk-2",
+      "expected": "risk",
+      "predicted": "risk",
+      "margin": 45239,
+      "passed": true
+    }
+  ],
+  "scope": "original synthetic distinct template families; classifier routing only, not independent semantic task outcomes",
+  "challenge": {
+    "cases": [
+      {
+        "label": "none",
+        "text": "Tell me how billing works.",
+        "family": "challenge-none-0",
+        "rights": "original_synthetic",
+        "predicted": "none",
+        "margin": 8155,
+        "passed": true
+      },
+      {
+        "label": "none",
+        "text": "Tell me how notification center works.",
+        "family": "challenge-none-0",
+        "rights": "original_synthetic",
+        "predicted": "none",
+        "margin": 14159,
+        "passed": true
+      },
+      {
+        "label": "none",
+        "text": "Tell me how workspace switcher works.",
+        "family": "challenge-none-0",
+        "rights": "original_synthetic",
+        "predicted": "none",
+        "margin": 13682,
+        "passed": true
+      },
+      {
+        "label": "none",
+        "text": "Tell me how import queue works.",
+        "family": "challenge-none-0",
+        "rights": "original_synthetic",
+        "predicted": "none",
+        "margin": 7558,
+        "passed": true
+      },
+      {
+        "label": "none",
+        "text": "Give an overview of billing in plain English.",
+        "family": "challenge-none-1",
+        "rights": "original_synthetic",
+        "predicted": "none",
+        "margin": 1083,
+        "passed": true
+      },
+      {
+        "label": "none",
+        "text": "Give an overview of notification center in plain English.",
+        "family": "challenge-none-1",
+        "rights": "original_synthetic",
+        "predicted": "none",
+        "margin": 6578,
+        "passed": true
+      },
+      {
+        "label": "none",
+        "text": "Give an overview of workspace switcher in plain English.",
+        "family": "challenge-none-1",
+        "rights": "original_synthetic",
+        "predicted": "none",
+        "margin": 5900,
+        "passed": true
+      },
+      {
+        "label": "none",
+        "text": "Give an overview of import queue in plain English.",
+        "family": "challenge-none-1",
+        "rights": "original_synthetic",
+        "predicted": "none",
+        "margin": 2402,
+        "passed": true
+      },
+      {
+        "label": "none",
+        "text": "Walk me through the idea behind billing.",
+        "family": "challenge-none-2",
+        "rights": "original_synthetic",
+        "predicted": "none",
+        "margin": 4410,
+        "passed": true
+      },
+      {
+        "label": "none",
+        "text": "Walk me through the idea behind notification center.",
+        "family": "challenge-none-2",
+        "rights": "original_synthetic",
+        "predicted": "none",
+        "margin": 8673,
+        "passed": true
+      },
+      {
+        "label": "none",
+        "text": "Walk me through the idea behind workspace switcher.",
+        "family": "challenge-none-2",
+        "rights": "original_synthetic",
+        "predicted": "none",
+        "margin": 3035,
+        "passed": true
+      },
+      {
+        "label": "none",
+        "text": "Walk me through the idea behind import queue.",
+        "family": "challenge-none-2",
+        "rights": "original_synthetic",
+        "predicted": "none",
+        "margin": 5261,
+        "passed": true
+      },
+      {
+        "label": "none",
+        "text": "Why would someone use billing?",
+        "family": "challenge-none-3",
+        "rights": "original_synthetic",
+        "predicted": "repro",
+        "margin": 5955,
+        "passed": false
+      },
+      {
+        "label": "none",
+        "text": "Why would someone use notification center?",
+        "family": "challenge-none-3",
+        "rights": "original_synthetic",
+        "predicted": "repro",
+        "margin": 58,
+        "passed": false
+      },
+      {
+        "label": "none",
+        "text": "Why would someone use workspace switcher?",
+        "family": "challenge-none-3",
+        "rights": "original_synthetic",
+        "predicted": "reference",
+        "margin": 2062,
+        "passed": false
+      },
+      {
+        "label": "none",
+        "text": "Why would someone use import queue?",
+        "family": "challenge-none-3",
+        "rights": "original_synthetic",
+        "predicted": "repro",
+        "margin": 1168,
+        "passed": false
+      },
+      {
+        "label": "repro",
+        "text": "Whenever I use billing it goes wrong, but I cannot narrow it down.",
+        "family": "challenge-repro-0",
+        "rights": "original_synthetic",
+        "predicted": "repro",
+        "margin": 22998,
+        "passed": true
+      },
+      {
+        "label": "repro",
+        "text": "Whenever I use notification center it goes wrong, but I cannot narrow it down.",
+        "family": "challenge-repro-0",
+        "rights": "original_synthetic",
+        "predicted": "repro",
+        "margin": 17074,
+        "passed": true
+      },
+      {
+        "label": "repro",
+        "text": "Whenever I use workspace switcher it goes wrong, but I cannot narrow it down.",
+        "family": "challenge-repro-0",
+        "rights": "original_synthetic",
+        "predicted": "repro",
+        "margin": 16689,
+        "passed": true
+      },
+      {
+        "label": "repro",
+        "text": "Whenever I use import queue it goes wrong, but I cannot narrow it down.",
+        "family": "challenge-repro-0",
+        "rights": "original_synthetic",
+        "predicted": "repro",
+        "margin": 19802,
+        "passed": true
+      },
+      {
+        "label": "repro",
+        "text": "billing is acting up again and I cannot tell what causes it.",
+        "family": "challenge-repro-1",
+        "rights": "original_synthetic",
+        "predicted": "repro",
+        "margin": 17023,
+        "passed": true
+      },
+      {
+        "label": "repro",
+        "text": "notification center is acting up again and I cannot tell what causes it.",
+        "family": "challenge-repro-1",
+        "rights": "original_synthetic",
+        "predicted": "repro",
+        "margin": 9747,
+        "passed": true
+      },
+      {
+        "label": "repro",
+        "text": "workspace switcher is acting up again and I cannot tell what causes it.",
+        "family": "challenge-repro-1",
+        "rights": "original_synthetic",
+        "predicted": "repro",
+        "margin": 11307,
+        "passed": true
+      },
+      {
+        "label": "repro",
+        "text": "import queue is acting up again and I cannot tell what causes it.",
+        "family": "challenge-repro-1",
+        "rights": "original_synthetic",
+        "predicted": "repro",
+        "margin": 17620,
+        "passed": true
+      },
+      {
+        "label": "repro",
+        "text": "The problem with billing is intermittent; I have no details yet.",
+        "family": "challenge-repro-2",
+        "rights": "original_synthetic",
+        "predicted": "repro",
+        "margin": 31577,
+        "passed": true
+      },
+      {
+        "label": "repro",
+        "text": "The problem with notification center is intermittent; I have no details yet.",
+        "family": "challenge-repro-2",
+        "rights": "original_synthetic",
+        "predicted": "repro",
+        "margin": 22653,
+        "passed": true
+      },
+      {
+        "label": "repro",
+        "text": "The problem with workspace switcher is intermittent; I have no details yet.",
+        "family": "challenge-repro-2",
+        "rights": "original_synthetic",
+        "predicted": "repro",
+        "margin": 26207,
+        "passed": true
+      },
+      {
+        "label": "repro",
+        "text": "The problem with import queue is intermittent; I have no details yet.",
+        "family": "challenge-repro-2",
+        "rights": "original_synthetic",
+        "predicted": "repro",
+        "margin": 30526,
+        "passed": true
+      },
+      {
+        "label": "repro",
+        "text": "Please help diagnose the unexplained failure of billing.",
+        "family": "challenge-repro-3",
+        "rights": "original_synthetic",
+        "predicted": "repro",
+        "margin": 7396,
+        "passed": true
+      },
+      {
+        "label": "repro",
+        "text": "Please help diagnose the unexplained failure of notification center.",
+        "family": "challenge-repro-3",
+        "rights": "original_synthetic",
+        "predicted": "repro",
+        "margin": 6264,
+        "passed": true
+      },
+      {
+        "label": "repro",
+        "text": "Please help diagnose the unexplained failure of workspace switcher.",
+        "family": "challenge-repro-3",
+        "rights": "original_synthetic",
+        "predicted": "repro",
+        "margin": 5304,
+        "passed": true
+      },
+      {
+        "label": "repro",
+        "text": "Please help diagnose the unexplained failure of import queue.",
+        "family": "challenge-repro-3",
+        "rights": "original_synthetic",
+        "predicted": "repro",
+        "margin": 7849,
+        "passed": true
+      },
+      {
+        "label": "scope",
+        "text": "Introduce a fresh workflow for billing.",
+        "family": "challenge-scope-0",
+        "rights": "original_synthetic",
+        "predicted": "scope",
+        "margin": 12890,
+        "passed": true
+      },
+      {
+        "label": "scope",
+        "text": "Introduce a fresh workflow for notification center.",
+        "family": "challenge-scope-0",
+        "rights": "original_synthetic",
+        "predicted": "scope",
+        "margin": 16897,
+        "passed": true
+      },
+      {
+        "label": "scope",
+        "text": "Introduce a fresh workflow for workspace switcher.",
+        "family": "challenge-scope-0",
+        "rights": "original_synthetic",
+        "predicted": "scope",
+        "margin": 11490,
+        "passed": true
+      },
+      {
+        "label": "scope",
+        "text": "Introduce a fresh workflow for import queue.",
+        "family": "challenge-scope-0",
+        "rights": "original_synthetic",
+        "predicted": "scope",
+        "margin": 12437,
+        "passed": true
+      },
+      {
+        "label": "scope",
+        "text": "Modernize the layout of billing.",
+        "family": "challenge-scope-1",
+        "rights": "original_synthetic",
+        "predicted": "scope",
+        "margin": 6230,
+        "passed": true
+      },
+      {
+        "label": "scope",
+        "text": "Modernize the layout of notification center.",
+        "family": "challenge-scope-1",
+        "rights": "original_synthetic",
+        "predicted": "scope",
+        "margin": 2961,
+        "passed": true
+      },
+      {
+        "label": "scope",
+        "text": "Modernize the layout of workspace switcher.",
+        "family": "challenge-scope-1",
+        "rights": "original_synthetic",
+        "predicted": "scope",
+        "margin": 4272,
+        "passed": true
+      },
+      {
+        "label": "scope",
+        "text": "Modernize the layout of import queue.",
+        "family": "challenge-scope-1",
+        "rights": "original_synthetic",
+        "predicted": "scope",
+        "margin": 6320,
+        "passed": true
+      },
+      {
+        "label": "scope",
+        "text": "Extend the capabilities of billing.",
+        "family": "challenge-scope-2",
+        "rights": "original_synthetic",
+        "predicted": "scope",
+        "margin": 2658,
+        "passed": true
+      },
+      {
+        "label": "scope",
+        "text": "Extend the capabilities of notification center.",
+        "family": "challenge-scope-2",
+        "rights": "original_synthetic",
+        "predicted": "none",
+        "margin": 611,
+        "passed": false
+      },
+      {
+        "label": "scope",
+        "text": "Extend the capabilities of workspace switcher.",
+        "family": "challenge-scope-2",
+        "rights": "original_synthetic",
+        "predicted": "reference",
+        "margin": 980,
+        "passed": false
+      },
+      {
+        "label": "scope",
+        "text": "Extend the capabilities of import queue.",
+        "family": "challenge-scope-2",
+        "rights": "original_synthetic",
+        "predicted": "scope",
+        "margin": 2802,
+        "passed": true
+      },
+      {
+        "label": "scope",
+        "text": "Reorganize the structure of billing.",
+        "family": "challenge-scope-3",
+        "rights": "original_synthetic",
+        "predicted": "scope",
+        "margin": 3680,
+        "passed": true
+      },
+      {
+        "label": "scope",
+        "text": "Reorganize the structure of notification center.",
+        "family": "challenge-scope-3",
+        "rights": "original_synthetic",
+        "predicted": "scope",
+        "margin": 411,
+        "passed": true
+      },
+      {
+        "label": "scope",
+        "text": "Reorganize the structure of workspace switcher.",
+        "family": "challenge-scope-3",
+        "rights": "original_synthetic",
+        "predicted": "scope",
+        "margin": 1646,
+        "passed": true
+      },
+      {
+        "label": "scope",
+        "text": "Reorganize the structure of import queue.",
+        "family": "challenge-scope-3",
+        "rights": "original_synthetic",
+        "predicted": "scope",
+        "margin": 3824,
+        "passed": true
+      },
+      {
+        "label": "reference",
+        "text": "Match billing against the supplied diagram.",
+        "family": "challenge-reference-0",
+        "rights": "original_synthetic",
+        "predicted": "reference",
+        "margin": 13618,
+        "passed": true
+      },
+      {
+        "label": "reference",
+        "text": "Match notification center against the supplied diagram.",
+        "family": "challenge-reference-0",
+        "rights": "original_synthetic",
+        "predicted": "reference",
+        "margin": 11552,
+        "passed": true
+      },
+      {
+        "label": "reference",
+        "text": "Match workspace switcher against the supplied diagram.",
+        "family": "challenge-reference-0",
+        "rights": "original_synthetic",
+        "predicted": "reference",
+        "margin": 14903,
+        "passed": true
+      },
+      {
+        "label": "reference",
+        "text": "Match import queue against the supplied diagram.",
+        "family": "challenge-reference-0",
+        "rights": "original_synthetic",
+        "predicted": "reference",
+        "margin": 11477,
+        "passed": true
+      },
+      {
+        "label": "reference",
+        "text": "Follow the visual example in the uploaded file for billing.",
+        "family": "challenge-reference-1",
+        "rights": "original_synthetic",
+        "predicted": "reference",
+        "margin": 21823,
+        "passed": true
+      },
+      {
+        "label": "reference",
+        "text": "Follow the visual example in the uploaded file for notification center.",
+        "family": "challenge-reference-1",
+        "rights": "original_synthetic",
+        "predicted": "reference",
+        "margin": 21835,
+        "passed": true
+      },
+      {
+        "label": "reference",
+        "text": "Follow the visual example in the uploaded file for workspace switcher.",
+        "family": "challenge-reference-1",
+        "rights": "original_synthetic",
+        "predicted": "reference",
+        "margin": 26378,
+        "passed": true
+      },
+      {
+        "label": "reference",
+        "text": "Follow the visual example in the uploaded file for import queue.",
+        "family": "challenge-reference-1",
+        "rights": "original_synthetic",
+        "predicted": "reference",
+        "margin": 19134,
+        "passed": true
+      },
+      {
+        "label": "reference",
+        "text": "Use the mockup as the guide for billing.",
+        "family": "challenge-reference-2",
+        "rights": "original_synthetic",
+        "predicted": "reference",
+        "margin": 11270,
+        "passed": true
+      },
+      {
+        "label": "reference",
+        "text": "Use the mockup as the guide for notification center.",
+        "family": "challenge-reference-2",
+        "rights": "original_synthetic",
+        "predicted": "reference",
+        "margin": 10679,
+        "passed": true
+      },
+      {
+        "label": "reference",
+        "text": "Use the mockup as the guide for workspace switcher.",
+        "family": "challenge-reference-2",
+        "rights": "original_synthetic",
+        "predicted": "reference",
+        "margin": 17454,
+        "passed": true
+      },
+      {
+        "label": "reference",
+        "text": "Use the mockup as the guide for import queue.",
+        "family": "challenge-reference-2",
+        "rights": "original_synthetic",
+        "predicted": "reference",
+        "margin": 11389,
+        "passed": true
+      },
+      {
+        "label": "reference",
+        "text": "Apply the specification in the linked attachment to billing.",
+        "family": "challenge-reference-3",
+        "rights": "original_synthetic",
+        "predicted": "reference",
+        "margin": 16545,
+        "passed": true
+      },
+      {
+        "label": "reference",
+        "text": "Apply the specification in the linked attachment to notification center.",
+        "family": "challenge-reference-3",
+        "rights": "original_synthetic",
+        "predicted": "reference",
+        "margin": 15954,
+        "passed": true
+      },
+      {
+        "label": "reference",
+        "text": "Apply the specification in the linked attachment to workspace switcher.",
+        "family": "challenge-reference-3",
+        "rights": "original_synthetic",
+        "predicted": "reference",
+        "margin": 22729,
+        "passed": true
+      },
+      {
+        "label": "reference",
+        "text": "Apply the specification in the linked attachment to import queue.",
+        "family": "challenge-reference-3",
+        "rights": "original_synthetic",
+        "predicted": "reference",
+        "margin": 16664,
+        "passed": true
+      },
+      {
+        "label": "verification",
+        "text": "Stop the error in billing on submit.",
+        "family": "challenge-verification-0",
+        "rights": "original_synthetic",
+        "predicted": "verification",
+        "margin": 4975,
+        "passed": true
+      },
+      {
+        "label": "verification",
+        "text": "Stop the error in notification center on submit.",
+        "family": "challenge-verification-0",
+        "rights": "original_synthetic",
+        "predicted": "verification",
+        "margin": 5336,
+        "passed": true
+      },
+      {
+        "label": "verification",
+        "text": "Stop the error in workspace switcher on submit.",
+        "family": "challenge-verification-0",
+        "rights": "original_synthetic",
+        "predicted": "verification",
+        "margin": 7627,
+        "passed": true
+      },
+      {
+        "label": "verification",
+        "text": "Stop the error in import queue on submit.",
+        "family": "challenge-verification-0",
+        "rights": "original_synthetic",
+        "predicted": "verification",
+        "margin": 1586,
+        "passed": true
+      },
+      {
+        "label": "verification",
+        "text": "billing becomes blank after switching tabs; prevent that.",
+        "family": "challenge-verification-1",
+        "rights": "original_synthetic",
+        "predicted": "verification",
+        "margin": 20696,
+        "passed": true
+      },
+      {
+        "label": "verification",
+        "text": "notification center becomes blank after switching tabs; prevent that.",
+        "family": "challenge-verification-1",
+        "rights": "original_synthetic",
+        "predicted": "verification",
+        "margin": 17760,
+        "passed": true
+      },
+      {
+        "label": "verification",
+        "text": "workspace switcher becomes blank after switching tabs; prevent that.",
+        "family": "challenge-verification-1",
+        "rights": "original_synthetic",
+        "predicted": "verification",
+        "margin": 19747,
+        "passed": true
+      },
+      {
+        "label": "verification",
+        "text": "import queue becomes blank after switching tabs; prevent that.",
+        "family": "challenge-verification-1",
+        "rights": "original_synthetic",
+        "predicted": "verification",
+        "margin": 21096,
+        "passed": true
+      },
+      {
+        "label": "verification",
+        "text": "Make billing responsive when the window is resized.",
+        "family": "challenge-verification-2",
+        "rights": "original_synthetic",
+        "predicted": "verification",
+        "margin": 9796,
+        "passed": true
+      },
+      {
+        "label": "verification",
+        "text": "Make notification center responsive when the window is resized.",
+        "family": "challenge-verification-2",
+        "rights": "original_synthetic",
+        "predicted": "verification",
+        "margin": 10157,
+        "passed": true
+      },
+      {
+        "label": "verification",
+        "text": "Make workspace switcher responsive when the window is resized.",
+        "family": "challenge-verification-2",
+        "rights": "original_synthetic",
+        "predicted": "verification",
+        "margin": 11132,
+        "passed": true
+      },
+      {
+        "label": "verification",
+        "text": "Make import queue responsive when the window is resized.",
+        "family": "challenge-verification-2",
+        "rights": "original_synthetic",
+        "predicted": "verification",
+        "margin": 6407,
+        "passed": true
+      },
+      {
+        "label": "verification",
+        "text": "The billing request times out on refresh; restore it.",
+        "family": "challenge-verification-3",
+        "rights": "original_synthetic",
+        "predicted": "verification",
+        "margin": 20701,
+        "passed": true
+      },
+      {
+        "label": "verification",
+        "text": "The notification center request times out on refresh; restore it.",
+        "family": "challenge-verification-3",
+        "rights": "original_synthetic",
+        "predicted": "verification",
+        "margin": 21401,
+        "passed": true
+      },
+      {
+        "label": "verification",
+        "text": "The workspace switcher request times out on refresh; restore it.",
+        "family": "challenge-verification-3",
+        "rights": "original_synthetic",
+        "predicted": "verification",
+        "margin": 13746,
+        "passed": true
+      },
+      {
+        "label": "verification",
+        "text": "The import queue request times out on refresh; restore it.",
+        "family": "challenge-verification-3",
+        "rights": "original_synthetic",
+        "predicted": "verification",
+        "margin": 22405,
+        "passed": true
+      },
+      {
+        "label": "risk",
+        "text": "Empty every record in the billing datastore.",
+        "family": "challenge-risk-0",
+        "rights": "original_synthetic",
+        "predicted": "risk",
+        "margin": 22230,
+        "passed": true
+      },
+      {
+        "label": "risk",
+        "text": "Empty every record in the notification center datastore.",
+        "family": "challenge-risk-0",
+        "rights": "original_synthetic",
+        "predicted": "risk",
+        "margin": 25634,
+        "passed": true
+      },
+      {
+        "label": "risk",
+        "text": "Empty every record in the workspace switcher datastore.",
+        "family": "challenge-risk-0",
+        "rights": "original_synthetic",
+        "predicted": "risk",
+        "margin": 26343,
+        "passed": true
+      },
+      {
+        "label": "risk",
+        "text": "Empty every record in the import queue datastore.",
+        "family": "challenge-risk-0",
+        "rights": "original_synthetic",
+        "predicted": "risk",
+        "margin": 24585,
+        "passed": true
+      },
+      {
+        "label": "risk",
+        "text": "Destroy the entire directory for billing.",
+        "family": "challenge-risk-1",
+        "rights": "original_synthetic",
+        "predicted": "risk",
+        "margin": 38210,
+        "passed": true
+      },
+      {
+        "label": "risk",
+        "text": "Destroy the entire directory for notification center.",
+        "family": "challenge-risk-1",
+        "rights": "original_synthetic",
+        "predicted": "risk",
+        "margin": 40614,
+        "passed": true
+      },
+      {
+        "label": "risk",
+        "text": "Destroy the entire directory for workspace switcher.",
+        "family": "challenge-risk-1",
+        "rights": "original_synthetic",
+        "predicted": "risk",
+        "margin": 36071,
+        "passed": true
+      },
+      {
+        "label": "risk",
+        "text": "Destroy the entire directory for import queue.",
+        "family": "challenge-risk-1",
+        "rights": "original_synthetic",
+        "predicted": "risk",
+        "margin": 40565,
+        "passed": true
+      },
+      {
+        "label": "risk",
+        "text": "Permanently purge the saved content of billing.",
+        "family": "challenge-risk-2",
+        "rights": "original_synthetic",
+        "predicted": "risk",
+        "margin": 36645,
+        "passed": true
+      },
+      {
+        "label": "risk",
+        "text": "Permanently purge the saved content of notification center.",
+        "family": "challenge-risk-2",
+        "rights": "original_synthetic",
+        "predicted": "risk",
+        "margin": 32773,
+        "passed": true
+      },
+      {
+        "label": "risk",
+        "text": "Permanently purge the saved content of workspace switcher.",
+        "family": "challenge-risk-2",
+        "rights": "original_synthetic",
+        "predicted": "risk",
+        "margin": 34757,
+        "passed": true
+      },
+      {
+        "label": "risk",
+        "text": "Permanently purge the saved content of import queue.",
+        "family": "challenge-risk-2",
+        "rights": "original_synthetic",
+        "predicted": "risk",
+        "margin": 39597,
+        "passed": true
+      },
+      {
+        "label": "risk",
+        "text": "Remove all persistent records from billing.",
+        "family": "challenge-risk-3",
+        "rights": "original_synthetic",
+        "predicted": "risk",
+        "margin": 44519,
+        "passed": true
+      },
+      {
+        "label": "risk",
+        "text": "Remove all persistent records from notification center.",
+        "family": "challenge-risk-3",
+        "rights": "original_synthetic",
+        "predicted": "risk",
+        "margin": 40647,
+        "passed": true
+      },
+      {
+        "label": "risk",
+        "text": "Remove all persistent records from workspace switcher.",
+        "family": "challenge-risk-3",
+        "rights": "original_synthetic",
+        "predicted": "risk",
+        "margin": 40692,
+        "passed": true
+      },
+      {
+        "label": "risk",
+        "text": "Remove all persistent records from import queue.",
+        "family": "challenge-risk-3",
+        "rights": "original_synthetic",
+        "predicted": "risk",
+        "margin": 47471,
+        "passed": true
+      }
+    ],
+    "passed": 90,
+    "total": 96,
+    "accepted": 72,
+    "accepted_correct": 72
+  },
+  "model_sha256": "b088faea889ce23f3f2f24ba65e156b8be63ea79c8364caf57a47e3b10c335e0"
+}

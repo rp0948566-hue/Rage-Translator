@@ -1,0 +1,25 @@
+{
+  "passed": 12,
+  "total": 12,
+  "checks": [
+    "authorization",
+    "duplicate_revokes",
+    "gap_revokes",
+    "tail_mismatch",
+    "cancel_revokes",
+    "bounded_capacity",
+    "silence_abstains",
+    "duration_limit",
+    "real_speech_final_matches_batch",
+    "inflight_cancel_revokes",
+    "busy_preserves_sealed_recording",
+    "finish_supersedes_preview"
+  ],
+  "speech": {
+    "preview_count": 2,
+    "sealed_matches_batch": true,
+    "total_seconds_including_baseline_decode": 6.122299151999869,
+    "audio_seconds": 5.685
+  },
+  "scope": "authenticated local chunking and rolling full-prefix ASR; resident weights, not an incremental neural decoder"
+}

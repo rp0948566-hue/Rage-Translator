@@ -1,0 +1,13 @@
+....F
+======================================================================
+FAIL: test_strict_scenarios (__main__.BenchmarkGate.test_strict_scenarios)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/5333bf068c3d/candidate/tests/test_performance_gate.py", line 26, in test_strict_scenarios
+    self.assertTrue(p.gate(True,reports))
+AssertionError: False is not true
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.001s
+
+FAILED (failures=1)

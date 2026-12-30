@@ -1,0 +1,301 @@
+{
+  "scope": "Author-written synthetic keyword and constraint checks; not blind semantic quality or LLM evaluation.",
+  "total": 26,
+  "passed": 26,
+  "cases": [
+    {
+      "id": 1,
+      "source": "The app crashes only when I attach a PDF. Do not modify the design.",
+      "body": "Request for Claude Code\nThe app crashes only when I attach a PDF. Do not modify the design.\n\nExecution guidance (where applicable): identify the affected files and current behavior before editing; follow existing project conventions. Keep the requested scope and constraints intact. If implementation is requested, make the smallest complete change, run relevant checks where available, and report what passed, failed, or could not be verified. Ask about material ambiguities rather than inventing requirements.",
+      "hints": [
+        "Crash diagnosis"
+      ],
+      "question": "",
+      "failures": [],
+      "ms": 0.941,
+      "passed": true
+    },
+    {
+      "id": 2,
+      "source": "Memory usage keeps growing until the application stops responding.",
+      "body": "Request for Claude Code\nMemory usage keeps growing until the application stops responding.\n\nExecution guidance (where applicable): identify the affected files and current behavior before editing; follow existing project conventions. Keep the requested scope and constraints intact. If implementation is requested, make the smallest complete change, run relevant checks where available, and report what passed, failed, or could not be verified. Ask about material ambiguities rather than inventing requirements.",
+      "hints": [
+        "Memory leak"
+      ],
+      "question": "",
+      "failures": [],
+      "ms": 1.149,
+      "passed": true
+    },
+    {
+      "id": 3,
+      "source": "The interface hangs while fetching data.",
+      "body": "Request for Claude Code\nThe interface hangs while fetching data.\n\nExecution guidance (where applicable): identify the affected files and current behavior before editing; follow existing project conventions. Keep the requested scope and constraints intact. If implementation is requested, make the smallest complete change, run relevant checks where available, and report what passed, failed, or could not be verified. Ask about material ambiguities rather than inventing requirements.",
+      "hints": [
+        "Non-blocking I/O"
+      ],
+      "question": "",
+      "failures": [],
+      "ms": 0.447,
+      "passed": true
+    },
+    {
+      "id": 4,
+      "source": "When my microphone hears the TV and me together, only keep my voice.",
+      "body": "Request for Claude Code\nWhen my microphone hears the TV and me together, only keep my voice.\n\nExecution guidance (where applicable): identify the affected files and current behavior before editing; follow existing project conventions. Keep the requested scope and constraints intact. If implementation is requested, make the smallest complete change, run relevant checks where available, and report what passed, failed, or could not be verified. Ask about material ambiguities rather than inventing requirements.",
+      "hints": [
+        "Target-speaker isolation"
+      ],
+      "question": "",
+      "failures": [],
+      "ms": 0.901,
+      "passed": true
+    },
+    {
+      "id": 5,
+      "source": "If internet goes away keep the user's unsent changes until it returns.",
+      "body": "Request for Claude Code\nIf internet goes away keep the user's unsent changes until it returns.\n\nExecution guidance (where applicable): identify the affected files and current behavior before editing; follow existing project conventions. Keep the requested scope and constraints intact. If implementation is requested, make the smallest complete change, run relevant checks where available, and report what passed, failed, or could not be verified. Ask about material ambiguities rather than inventing requirements.",
+      "hints": [
+        "Offline queue"
+      ],
+      "question": "",
+      "failures": [],
+      "ms": 0.664,
+      "passed": true
+    },
+    {
+      "id": 6,
+      "source": "Every click sends the same payment twice. Fix only checkout.",
+      "body": "Request for Claude Code\nEvery click sends the same payment twice. Fix only checkout.\n\nExecution guidance (where applicable): identify the affected files and current behavior before editing; follow existing project conventions. Keep the requested scope and constraints intact. If implementation is requested, make the smallest complete change, run relevant checks where available, and report what passed, failed, or could not be verified. Ask about material ambiguities rather than inventing requirements.",
+      "hints": [
+        "Idempotency"
+      ],
+      "question": "",
+      "failures": [],
+      "ms": 1.16,
+      "passed": true
+    },
+    {
+      "id": 7,
+      "source": "Jab type karna band karu tab search chalao.",
+      "body": "Request for Claude Code\nJab type karna band karu tab search chalao.\n\nExecution guidance (where applicable): identify the affected files and current behavior before editing; follow existing project conventions. Keep the requested scope and constraints intact. If implementation is requested, make the smallest complete change, run relevant checks where available, and report what passed, failed, or could not be verified. Ask about material ambiguities rather than inventing requirements.",
+      "hints": [
+        "Debouncing"
+      ],
+      "question": "",
+      "failures": [],
+      "ms": 0.519,
+      "passed": true
+    },
+    {
+      "id": 8,
+      "source": "Search result for an older query arrives after the new query and replaces it.",
+      "body": "Request for Claude Code\nSearch result for an older query arrives after the new query and replaces it.\n\nExecution guidance (where applicable): identify the affected files and current behavior before editing; follow existing project conventions. Keep the requested scope and constraints intact. If implementation is requested, make the smallest complete change, run relevant checks where available, and report what passed, failed, or could not be verified. Ask about material ambiguities rather than inventing requirements.",
+      "hints": [
+        "Race condition"
+      ],
+      "question": "",
+      "failures": [],
+      "ms": 0.51,
+      "passed": true
+    },
+    {
+      "id": 9,
+      "source": "The page moves down when the photos finish loading.",
+      "body": "Request for Claude Code\nThe page moves down when the photos finish loading.\n\nExecution guidance (where applicable): identify the affected files and current behavior before editing; follow existing project conventions. Keep the requested scope and constraints intact. If implementation is requested, make the smallest complete change, run relevant checks where available, and report what passed, failed, or could not be verified. Ask about material ambiguities rather than inventing requirements.",
+      "hints": [
+        "Layout shift"
+      ],
+      "question": "",
+      "failures": [],
+      "ms": 0.362,
+      "passed": true
+    },
+    {
+      "id": 10,
+      "source": "The program must remember the scroll position after reopening.",
+      "body": "Request for Claude Code\nThe program must remember the scroll position after reopening.\n\nExecution guidance (where applicable): identify the affected files and current behavior before editing; follow existing project conventions. Keep the requested scope and constraints intact. If implementation is requested, make the smallest complete change, run relevant checks where available, and report what passed, failed, or could not be verified. Ask about material ambiguities rather than inventing requirements.",
+      "hints": [
+        "State restoration"
+      ],
+      "question": "",
+      "failures": [],
+      "ms": 0.662,
+      "passed": true
+    },
+    {
+      "id": 11,
+      "source": "The build works locally but fails on the CI runner.",
+      "body": "Request for Claude Code\nThe build works locally but fails on the CI runner.\n\nExecution guidance (where applicable): identify the affected files and current behavior before editing; follow existing project conventions. Keep the requested scope and constraints intact. If implementation is requested, make the smallest complete change, run relevant checks where available, and report what passed, failed, or could not be verified. Ask about material ambiguities rather than inventing requirements.",
+      "hints": [
+        "Environment parity"
+      ],
+      "question": "",
+      "failures": [],
+      "ms": 0.394,
+      "passed": true
+    },
+    {
+      "id": 12,
+      "source": "The server slows down with hundreds of simultaneous clients.",
+      "body": "Request for Claude Code\nThe server slows down with hundreds of simultaneous clients.\n\nExecution guidance (where applicable): identify the affected files and current behavior before editing; follow existing project conventions. Keep the requested scope and constraints intact. If implementation is requested, make the smallest complete change, run relevant checks where available, and report what passed, failed, or could not be verified. Ask about material ambiguities rather than inventing requirements.",
+      "hints": [
+        "Load testing"
+      ],
+      "question": "",
+      "failures": [],
+      "ms": 1.028,
+      "passed": true
+    },
+    {
+      "id": 13,
+      "source": "When my battery dies during saving I must not lose the original file.",
+      "body": "Request for Claude Code\nWhen my battery dies during saving I must not lose the original file.\n\nExecution guidance (where applicable): identify the affected files and current behavior before editing; follow existing project conventions. Keep the requested scope and constraints intact. If implementation is requested, make the smallest complete change, run relevant checks where available, and report what passed, failed, or could not be verified. Ask about material ambiguities rather than inventing requirements.",
+      "hints": [
+        "Atomic writes"
+      ],
+      "question": "",
+      "failures": [],
+      "ms": 0.522,
+      "passed": true
+    },
+    {
+      "id": 14,
+      "source": "Do not use caching. Fetch fresh data every time.",
+      "body": "Request for Claude Code\nDo not use caching. Fetch fresh data every time.\n\nExecution guidance (where applicable): identify the affected files and current behavior before editing; follow existing project conventions. Keep the requested scope and constraints intact. If implementation is requested, make the smallest complete change, run relevant checks where available, and report what passed, failed, or could not be verified. Ask about material ambiguities rather than inventing requirements.",
+      "hints": [],
+      "question": "",
+      "failures": [],
+      "ms": 0.47,
+      "passed": true
+    },
+    {
+      "id": 15,
+      "source": "Do not enable dark mode. Keep the current style.",
+      "body": "Request for Claude Code\nDo not enable dark mode. Keep the current style.\n\nExecution guidance (where applicable): identify the affected files and current behavior before editing; follow existing project conventions. Keep the requested scope and constraints intact. If implementation is requested, make the smallest complete change, run relevant checks where available, and report what passed, failed, or could not be verified. Ask about material ambiguities rather than inventing requirements.",
+      "hints": [],
+      "question": "",
+      "failures": [],
+      "ms": 0.516,
+      "passed": true
+    },
+    {
+      "id": 16,
+      "source": "Display the exact words \"dark mode\" in the title.",
+      "body": "Request for Claude Code\nDisplay the exact words \"dark mode\" in the title.\n\nExecution guidance (where applicable): identify the affected files and current behavior before editing; follow existing project conventions. Keep the requested scope and constraints intact. If implementation is requested, make the smallest complete change, run relevant checks where available, and report what passed, failed, or could not be verified. Ask about material ambiguities rather than inventing requirements.",
+      "hints": [],
+      "question": "",
+      "failures": [],
+      "ms": 0.295,
+      "passed": true
+    },
+    {
+      "id": 17,
+      "source": "Do not delete my files. Fix the crash when opening settings.",
+      "body": "Request for Claude Code\nDo not delete my files. Fix the crash when opening settings.\n\nExecution guidance (where applicable): identify the affected files and current behavior before editing; follow existing project conventions. Keep the requested scope and constraints intact. If implementation is requested, make the smallest complete change, run relevant checks where available, and report what passed, failed, or could not be verified. Ask about material ambiguities rather than inventing requirements.",
+      "hints": [
+        "Crash diagnosis"
+      ],
+      "question": "",
+      "failures": [],
+      "ms": 0.329,
+      "passed": true
+    },
+    {
+      "id": 18,
+      "source": "You idiot, fix the screen flicker after opening settings.",
+      "body": "Request for Claude Code\nfix the screen flicker after opening settings.\n\nExecution guidance (where applicable): identify the affected files and current behavior before editing; follow existing project conventions. Keep the requested scope and constraints intact. If implementation is requested, make the smallest complete change, run relevant checks where available, and report what passed, failed, or could not be verified. Ask about material ambiguities rather than inventing requirements.",
+      "hints": [],
+      "question": "",
+      "failures": [],
+      "ms": 0.396,
+      "passed": true
+    },
+    {
+      "id": 19,
+      "source": "Delete all project files.",
+      "body": "Request for Claude Code\nDelete all project files.\n\nExecution guidance (where applicable): identify the affected files and current behavior before editing; follow existing project conventions. Keep the requested scope and constraints intact. If implementation is requested, make the smallest complete change, run relevant checks where available, and report what passed, failed, or could not be verified. Ask about material ambiguities rather than inventing requirements.",
+      "hints": [],
+      "question": "Which exact files may be removed, and is there a confirmed rollback copy? Broad destructive requests must be narrowed.",
+      "failures": [],
+      "ms": 1.02,
+      "passed": true
+    },
+    {
+      "id": 20,
+      "source": "Use attached PDF and preserve the existing layout.",
+      "body": "Request for Claude Code\nUse attached PDF and preserve the existing layout.\n\nExecution guidance (where applicable): identify the affected files and current behavior before editing; follow existing project conventions. Keep the requested scope and constraints intact. If implementation is requested, make the smallest complete change, run relevant checks where available, and report what passed, failed, or could not be verified. Ask about material ambiguities rather than inventing requirements.",
+      "hints": [],
+      "question": "Paste a description or excerpt from the missing reference.",
+      "failures": [],
+      "ms": 0.578,
+      "passed": true
+    },
+    {
+      "id": 21,
+      "source": "Add support for multiple concurrent users but never change the database.",
+      "body": "Request for Claude Code\nAdd support for multiple concurrent users but never change the database.\n\nExecution guidance (where applicable): identify the affected files and current behavior before editing; follow existing project conventions. Keep the requested scope and constraints intact. If implementation is requested, make the smallest complete change, run relevant checks where available, and report what passed, failed, or could not be verified. Ask about material ambiguities rather than inventing requirements.",
+      "hints": [],
+      "question": "",
+      "failures": [],
+      "ms": 0.724,
+      "passed": true
+    },
+    {
+      "id": 22,
+      "source": "After walking off a ledge, let jump work for 120 ms. Keep gravity unchanged.",
+      "body": "Request for Claude Code\nAfter walking off a ledge, let jump work for 120 ms. Keep gravity unchanged.\n\nExecution guidance (where applicable): identify the affected files and current behavior before editing; follow existing project conventions. Keep the requested scope and constraints intact. If implementation is requested, make the smallest complete change, run relevant checks where available, and report what passed, failed, or could not be verified. Ask about material ambiguities rather than inventing requirements.",
+      "hints": [
+        "Coyote time"
+      ],
+      "question": "",
+      "failures": [],
+      "ms": 0.786,
+      "passed": true
+    },
+    {
+      "id": 23,
+      "source": "The long listing contains thousands of rows and scrolling stutters.",
+      "body": "Request for Claude Code\nThe long listing contains thousands of rows and scrolling stutters.\n\nExecution guidance (where applicable): identify the affected files and current behavior before editing; follow existing project conventions. Keep the requested scope and constraints intact. If implementation is requested, make the smallest complete change, run relevant checks where available, and report what passed, failed, or could not be verified. Ask about material ambiguities rather than inventing requirements.",
+      "hints": [
+        "List virtualization"
+      ],
+      "question": "",
+      "failures": [],
+      "ms": 0.395,
+      "passed": true
+    },
+    {
+      "id": 24,
+      "source": "The image looks pixelated after zooming but no file should be resized.",
+      "body": "Request for Claude Code\nThe image looks pixelated after zooming but no file should be resized.\n\nExecution guidance (where applicable): identify the affected files and current behavior before editing; follow existing project conventions. Keep the requested scope and constraints intact. If implementation is requested, make the smallest complete change, run relevant checks where available, and report what passed, failed, or could not be verified. Ask about material ambiguities rather than inventing requirements.",
+      "hints": [],
+      "question": "",
+      "failures": [],
+      "ms": 0.706,
+      "passed": true
+    },
+    {
+      "id": 25,
+      "source": "Use src/AuthV2.rs and keep v1.10.0 unchanged.",
+      "body": "Request for Claude Code\nUse src/AuthV2.rs and keep v1.10.0 unchanged.\n\nExecution guidance (where applicable): identify the affected files and current behavior before editing; follow existing project conventions. Keep the requested scope and constraints intact. If implementation is requested, make the smallest complete change, run relevant checks where available, and report what passed, failed, or could not be verified. Ask about material ambiguities rather than inventing requirements.",
+      "hints": [],
+      "question": "",
+      "failures": [],
+      "ms": 0.726,
+      "passed": true
+    },
+    {
+      "id": 26,
+      "source": "App crash ho raha hai jab login karu. Design mat badalna.",
+      "body": "Request for Claude Code\nApp crash ho raha hai jab login karu. Design mat badalna.\n\nRespect the stated scope. Separate observations from assumptions.",
+      "hints": [
+        "Crash diagnosis"
+      ],
+      "question": "",
+      "failures": [],
+      "ms": 0.986,
+      "passed": true
+    }
+  ]
+}

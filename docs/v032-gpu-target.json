@@ -1,0 +1,5 @@
+{
+  "status": "blocked",
+  "reason": "nvidia-smi unavailable; no target GPU exposed in this environment",
+  "gpu_inference_verified": false
+}

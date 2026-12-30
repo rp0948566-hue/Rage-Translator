@@ -1,0 +1,148 @@
+{
+  "schema": 1,
+  "source_sha256": "754f07d5dd481e96649af3825ec87901744a595290b7efb41d6fd97c27f8b2a0",
+  "new_binary_sha256": "850447b29985752df2528fe067c95fbe6b0c4c7dc28c1284bc93325afd02ec57",
+  "binary_retained": false,
+  "checks": [
+    {
+      "id": "signed_pack_checks",
+      "status": "pass",
+      "exit_code": 0,
+      "duration_ms": 416
+    },
+    {
+      "id": "toolchain_doctor_checks",
+      "status": "pass",
+      "exit_code": 0,
+      "duration_ms": 117
+    },
+    {
+      "id": "audio_worklet_checks",
+      "status": "pass",
+      "exit_code": 0,
+      "duration_ms": 824
+    },
+    {
+      "id": "trainer_evaluator_checks",
+      "status": "pass",
+      "exit_code": 0,
+      "duration_ms": 64
+    },
+    {
+      "id": "qualification_checks",
+      "status": "pass",
+      "exit_code": 0,
+      "duration_ms": 1171
+    },
+    {
+      "id": "holdout_gate_checks",
+      "status": "pass",
+      "exit_code": 0,
+      "duration_ms": 166
+    },
+    {
+      "id": "distribution_checks",
+      "status": "pass",
+      "exit_code": 0,
+      "duration_ms": 115
+    },
+    {
+      "id": "windows_build_checks",
+      "status": "pass",
+      "exit_code": 0,
+      "duration_ms": 115
+    },
+    {
+      "id": "transport_harness_checks",
+      "status": "pass",
+      "exit_code": 0,
+      "duration_ms": 115
+    },
+    {
+      "id": "signed_update_checks",
+      "status": "pass",
+      "exit_code": 0,
+      "duration_ms": 1069
+    },
+    {
+      "id": "profile_registry_checks",
+      "status": "pass",
+      "exit_code": 0,
+      "duration_ms": 115
+    },
+    {
+      "id": "performance_harness_checks",
+      "status": "pass",
+      "exit_code": 0,
+      "duration_ms": 166
+    },
+    {
+      "id": "blood_reference_checks",
+      "status": "pass",
+      "exit_code": 0,
+      "duration_ms": 86086
+    },
+    {
+      "id": "toolchain_ready",
+      "status": "pass",
+      "exit_code": 0,
+      "duration_ms": 115
+    },
+    {
+      "id": "native_build",
+      "status": "pass",
+      "exit_code": 0,
+      "duration_ms": 11933
+    },
+    {
+      "id": "coach_holdout",
+      "status": "pass",
+      "exit_code": 0,
+      "duration_ms": 216
+    },
+    {
+      "id": "blood_runtime",
+      "status": "pass",
+      "exit_code": 0,
+      "duration_ms": 969,
+      "scope": "Linux native independent delivery authorization; Windows/global platform qualification separate"
+    },
+    {
+      "id": "semantic_quality",
+      "status": "blocked",
+      "reason": "Independent blinded semantic and adversarial evaluations not implemented."
+    },
+    {
+      "id": "streaming_voice",
+      "status": "blocked",
+      "reason": "Persistent model-loaded local worker, rolling previews and paired noise benchmark implemented; continuous incremental decoder, physical-acoustic and competing-speaker qualification still unavailable."
+    },
+    {
+      "id": "target_gpu_latency",
+      "status": "blocked",
+      "reason": "Resident GPU inference, resource pressure and sustained target-laptop latency unverified."
+    },
+    {
+      "id": "cross_platform_adapters",
+      "status": "blocked",
+      "reason": "Native Linux, Windows, macOS and editor adapter qualification incomplete."
+    },
+    {
+      "id": "security_audit",
+      "status": "blocked",
+      "reason": "Independent security assessment and production signing/rollback controls incomplete."
+    },
+    {
+      "id": "training",
+      "status": "blocked",
+      "reason": "No trained weights or licensed real-world evaluation corpus verified."
+    },
+    {
+      "id": "packaging",
+      "status": "blocked",
+      "reason": "Install/upgrade/uninstall and signed production distribution unqualified."
+    }
+  ],
+  "release_ready": false,
+  "scope": "Local diagnostic, not a signature or production attestation."
+}

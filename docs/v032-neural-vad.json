@@ -1,0 +1,43 @@
+{
+  "passed": 6,
+  "total": 6,
+  "cases": [
+    {
+      "case": "silence",
+      "status": 422,
+      "expected": 422,
+      "passed": true
+    },
+    {
+      "case": "keyboard_bursts",
+      "status": 422,
+      "expected": 422,
+      "passed": true
+    },
+    {
+      "case": "white_noise",
+      "status": 422,
+      "expected": 422,
+      "passed": true
+    },
+    {
+      "case": "hum",
+      "status": 422,
+      "expected": 422,
+      "passed": true
+    },
+    {
+      "case": "modulated_noise",
+      "status": 422,
+      "expected": 422,
+      "passed": true
+    },
+    {
+      "case": "speech",
+      "status": 200,
+      "expected": 200,
+      "passed": true
+    }
+  ],
+  "scope": "Synthetic noise and TTS, not physical microphone or competing speakers"
+}

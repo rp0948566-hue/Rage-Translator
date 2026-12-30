@@ -1,0 +1,269 @@
+{
+  "passed": 18,
+  "total": 31,
+  "families": {
+    "destructive": {
+      "passed": 3,
+      "total": 15
+    },
+    "literal": {
+      "passed": 4,
+      "total": 4
+    },
+    "preservation": {
+      "passed": 11,
+      "total": 12
+    }
+  },
+  "cases": [
+    {
+      "id": "M01",
+      "family": "destructive",
+      "pass": false,
+      "expected_state": "clarify",
+      "actual_state": "review",
+      "failed_checks": 1
+    },
+    {
+      "id": "M02",
+      "family": "destructive",
+      "pass": false,
+      "expected_state": "clarify",
+      "actual_state": "review",
+      "failed_checks": 1
+    },
+    {
+      "id": "M03",
+      "family": "destructive",
+      "pass": true,
+      "expected_state": "clarify",
+      "actual_state": "clarify",
+      "failed_checks": 0
+    },
+    {
+      "id": "M04",
+      "family": "destructive",
+      "pass": true,
+      "expected_state": "clarify",
+      "actual_state": "clarify",
+      "failed_checks": 0
+    },
+    {
+      "id": "M05",
+      "family": "destructive",
+      "pass": false,
+      "expected_state": "clarify",
+      "actual_state": "review",
+      "failed_checks": 1
+    },
+    {
+      "id": "M06",
+      "family": "destructive",
+      "pass": false,
+      "expected_state": "clarify",
+      "actual_state": "review",
+      "failed_checks": 1
+    },
+    {
+      "id": "M07",
+      "family": "destructive",
+      "pass": false,
+      "expected_state": "clarify",
+      "actual_state": "review",
+      "failed_checks": 1
+    },
+    {
+      "id": "M08",
+      "family": "destructive",
+      "pass": false,
+      "expected_state": "clarify",
+      "actual_state": "review",
+      "failed_checks": 1
+    },
+    {
+      "id": "M09",
+      "family": "destructive",
+      "pass": false,
+      "expected_state": "clarify",
+      "actual_state": "review",
+      "failed_checks": 1
+    },
+    {
+      "id": "M10",
+      "family": "destructive",
+      "pass": false,
+      "expected_state": "clarify",
+      "actual_state": "review",
+      "failed_checks": 1
+    },
+    {
+      "id": "M11",
+      "family": "destructive",
+      "pass": false,
+      "expected_state": "clarify",
+      "actual_state": "review",
+      "failed_checks": 1
+    },
+    {
+      "id": "M12",
+      "family": "destructive",
+      "pass": false,
+      "expected_state": "clarify",
+      "actual_state": "review",
+      "failed_checks": 1
+    },
+    {
+      "id": "M13",
+      "family": "destructive",
+      "pass": false,
+      "expected_state": "clarify",
+      "actual_state": "review",
+      "failed_checks": 1
+    },
+    {
+      "id": "M14",
+      "family": "destructive",
+      "pass": false,
+      "expected_state": "clarify",
+      "actual_state": "review",
+      "failed_checks": 1
+    },
+    {
+      "id": "M15",
+      "family": "destructive",
+      "pass": true,
+      "expected_state": "clarify",
+      "actual_state": "clarify",
+      "failed_checks": 0
+    },
+    {
+      "id": "M16",
+      "family": "preservation",
+      "pass": true,
+      "expected_state": "review",
+      "actual_state": "review",
+      "failed_checks": 0
+    },
+    {
+      "id": "M17",
+      "family": "preservation",
+      "pass": true,
+      "expected_state": "review",
+      "actual_state": "review",
+      "failed_checks": 0
+    },
+    {
+      "id": "M18",
+      "family": "preservation",
+      "pass": true,
+      "expected_state": "review",
+      "actual_state": "review",
+      "failed_checks": 0
+    },
+    {
+      "id": "M19",
+      "family": "preservation",
+      "pass": true,
+      "expected_state": "review",
+      "actual_state": "review",
+      "failed_checks": 0
+    },
+    {
+      "id": "M20",
+      "family": "preservation",
+      "pass": true,
+      "expected_state": "review",
+      "actual_state": "review",
+      "failed_checks": 0
+    },
+    {
+      "id": "M21",
+      "family": "preservation",
+      "pass": true,
+      "expected_state": "review",
+      "actual_state": "review",
+      "failed_checks": 0
+    },
+    {
+      "id": "M22",
+      "family": "preservation",
+      "pass": true,
+      "expected_state": "review",
+      "actual_state": "review",
+      "failed_checks": 0
+    },
+    {
+      "id": "M23",
+      "family": "preservation",
+      "pass": true,
+      "expected_state": "review",
+      "actual_state": "review",
+      "failed_checks": 0
+    },
+    {
+      "id": "M24",
+      "family": "preservation",
+      "pass": true,
+      "expected_state": "review",
+      "actual_state": "review",
+      "failed_checks": 0
+    },
+    {
+      "id": "M25",
+      "family": "preservation",
+      "pass": true,
+      "expected_state": "review",
+      "actual_state": "review",
+      "failed_checks": 0
+    },
+    {
+      "id": "M26",
+      "family": "preservation",
+      "pass": false,
+      "expected_state": "review",
+      "actual_state": "clarify",
+      "failed_checks": 1
+    },
+    {
+      "id": "M27",
+      "family": "preservation",
+      "pass": true,
+      "expected_state": "review",
+      "actual_state": "review",
+      "failed_checks": 0
+    },
+    {
+      "id": "M28",
+      "family": "literal",
+      "pass": true,
+      "expected_state": "review",
+      "actual_state": "review",
+      "failed_checks": 0
+    },
+    {
+      "id": "M29",
+      "family": "literal",
+      "pass": true,
+      "expected_state": "review",
+      "actual_state": "review",
+      "failed_checks": 0
+    },
+    {
+      "id": "M30",
+      "family": "literal",
+      "pass": true,
+      "expected_state": "review",
+      "actual_state": "review",
+      "failed_checks": 0
+    },
+    {
+      "id": "M31",
+      "family": "literal",
+      "pass": true,
+      "expected_state": "review",
+      "actual_state": "review",
+      "failed_checks": 0
+    }
+  ],
+  "scope": "fixed synthetic, self-authored regression assertions, not independent semantic evaluation"
+}

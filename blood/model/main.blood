@@ -1,0 +1,88 @@
+namespace model
+pub fn main() -> u8 { 0 }
+priv fn allow_write(sealed: bool, current: u64, checked: u64, approved: u64, focused: bool, gap: bool, terminal: bool) -> bool {
+    if !sealed { return false }
+    if terminal { return false }
+    if gap { return false }
+    if !focused { return false }
+    if current != checked { return false }
+    if current != approved { return false }
+    true
+}
+
+test "allow the reviewed revision" {
+    assert allow_write(true, 2, 2, 2, true, false, false)
+}
+
+test "reject a stale result" {
+    assert !allow_write(true, 2, 1, 2, true, false, false)
+}
+
+test "reject a stale approval" {
+    assert !allow_write(true, 2, 2, 1, true, false, false)
+}
+
+test "reject a changed destination" {
+    assert !allow_write(true, 2, 2, 2, false, false, false)
+}
+
+test "reject unsealed input" {
+    assert !allow_write(false, 2, 2, 2, true, false, false)
+}
+
+test "reject a gap" {
+    assert !allow_write(true, 2, 2, 2, true, true, false)
+}
+
+test "reject a second write" {
+    assert !allow_write(true, 2, 2, 2, true, false, true)
+}
+
+// Revisions 0 to 2 are legal. The sentinel 3 means "not checked or approved".
+// An outcome of 0 is live, 1 is cancelled and 2 is a simulated insert.
+@derive(Copy)
+priv struct Session {
+    rev: u64, sealed: bool, checked: u64, approved: u64,
+    focused: bool, gap: bool, outcome: u64
+}
+
+priv fn begin() -> Session {
+    Session { rev: 0, sealed: false, checked: 3, approved: 3,
+              focused: true, gap: false, outcome: 0 }
+}
+
+priv fn advance(mut s: Session, event: str) {
+    if s.outcome != 0 { return }
+    if event == "cancel" {
+        s.outcome = 1
+        s.checked = 3
+        s.approved = 3
+        return
+    }
+    if event == "stop" { s.sealed = true }
+    if event == "blur" { s.focused = false }
+    if event == "edit" {
+        if s.rev < 2 {
+            s.rev += 1
+            s.sealed = false
+            s.checked = 3
+            s.approved = 3
+        }
+    }
+    if event == "gap" {
+        s.gap = true
+        s.checked = 3
+        s.approved = 3
+    }
+    if s.gap { return }
+    if !s.sealed { return }
+    if event == "pass0" && s.rev == 0 { s.checked = 0 }
+    if event == "pass1" && s.rev == 1 { s.checked = 1 }
+    if event == "pass2" && s.rev == 2 { s.checked = 2 }
+    if event == "approve" && s.focused && s.checked == s.rev {
+        s.approved = s.rev
+    }
+    if event == "insert" && allow_write(s.sealed, s.rev, s.checked, s.approved, s.focused, s.gap, s.outcome != 0) {
+        s.outcome = 2
+    }
+}

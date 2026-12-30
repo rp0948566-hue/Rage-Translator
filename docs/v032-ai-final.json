@@ -1,0 +1,29 @@
+{
+  "model": "Qwen2.5 1.5B Instruct Q4_K_M",
+  "cases": [
+    {
+      "case": 1,
+      "status": 200,
+      "seconds": 6.681352814999855,
+      "changed": true,
+      "untrusted_suggestion_denied_approval": true,
+      "canonical_copy_unchanged": true
+    },
+    {
+      "case": 2,
+      "status": 200,
+      "seconds": 4.884223772000041,
+      "changed": true,
+      "untrusted_suggestion_denied_approval": true,
+      "canonical_copy_unchanged": true
+    },
+    {
+      "case": 3,
+      "status": 422,
+      "seconds": 4.718610203000026,
+      "changed": false,
+      "canonical_copy_unchanged": true
+    }
+  ],
+  "scope": "Smoke tests only: not semantic task-outcome evaluation."
+}

@@ -1,0 +1,14 @@
+.....F.
+======================================================================
+FAIL: test_valid (__main__.Packs.test_valid)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/5333bf068c3d/candidate/tests/test_pack.py", line 17, in test_valid
+    def test_valid(self):self.assertEqual(p.verify(self.payload,self.sig,self.pub,minimum=1),self.data)
+                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: None != {'schema': 1, 'version': 2, 'profiles': {[49 chars]s.'}}
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.198s
+
+FAILED (failures=1)

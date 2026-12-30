@@ -1,0 +1,81 @@
+{
+  "schema": 1,
+  "binary": "legacy preview",
+  "binary_sha256": "c3ea5f738889e9b85a9494448ca9d779831376de5409705d187724b4c285f5a6",
+  "platform": "Linux",
+  "architecture": "x86_64",
+  "scope": "deterministic authenticated localhost HTTP round trip; not AI, ASR or semantic quality",
+  "warmup_passed": true,
+  "scenarios": [
+    {
+      "expected": 100,
+      "completed": 100,
+      "outcomes": {
+        "ok": 100,
+        "wrong": 0,
+        "timeout": 0,
+        "busy": 0,
+        "http_error": 0,
+        "transport_error": 0,
+        "deadline": 0
+      },
+      "p50_ms": 1.447,
+      "p95_ms": 4.044,
+      "p99_ms": 5.08,
+      "p95_limit_ms": 25,
+      "p99_limit_ms": 150,
+      "passed": true,
+      "id": "single",
+      "workers": 1,
+      "elapsed_ms": 199.94,
+      "successful_requests_per_second": 500.15
+    },
+    {
+      "expected": 300,
+      "completed": 300,
+      "outcomes": {
+        "ok": 300,
+        "wrong": 0,
+        "timeout": 0,
+        "busy": 0,
+        "http_error": 0,
+        "transport_error": 0,
+        "deadline": 0
+      },
+      "p50_ms": 10.799,
+      "p95_ms": 30.193,
+      "p99_ms": 47.349,
+      "p95_limit_ms": 25,
+      "p99_limit_ms": 150,
+      "passed": false,
+      "id": "parallel8",
+      "workers": 8,
+      "elapsed_ms": 523.45,
+      "successful_requests_per_second": 573.12
+    },
+    {
+      "expected": 500,
+      "completed": 500,
+      "outcomes": {
+        "ok": 500,
+        "wrong": 0,
+        "timeout": 0,
+        "busy": 0,
+        "http_error": 0,
+        "transport_error": 0,
+        "deadline": 0
+      },
+      "p50_ms": 20.023,
+      "p95_ms": 63.064,
+      "p99_ms": 80.294,
+      "p95_limit_ms": 75,
+      "p99_limit_ms": 250,
+      "passed": true,
+      "id": "parallel16",
+      "workers": 16,
+      "elapsed_ms": 848.11,
+      "successful_requests_per_second": 589.54
+    }
+  ],
+  "gate_passed": false
+}

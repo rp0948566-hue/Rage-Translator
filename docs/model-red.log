@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "/workspace/scratch/5333bf068c3d/candidate/tests/model_integrity.py", line 14, in <module>
+    assert 'data-ai="no"' in html,'Unverified weight was advertised as ready'
+           ^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: Unverified weight was advertised as ready

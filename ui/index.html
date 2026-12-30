@@ -1,0 +1,25 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Rage Translator</title><link rel="icon" href="/logo.png" type="image/png"><link rel="stylesheet" href="/style.css"><script defer src="/app.js"></script></head>
+<body data-key="TOKEN_HERE" data-ai="AI_HERE" data-voice="VOICE_HERE" data-asr-model="ASR_MODEL_HERE">
+<header><div class="nav"><div class="brand"><img src="/logo.png" width="33" height="33" alt=""> Rage Translator</div><div class="row"><span class="local">Local workspace</span><button id="help" class="link">Help</button></div></div></header>
+<main><section class="intro"><div><h1>Prompt studio</h1><p>Turn rough requests into precise prompts.</p></div><label class="target">Target format <select id="target"><option>General</option><option>Cursor</option><option>Claude Code</option><option>Codex</option><option>ChatGPT</option><option>Claude</option><option>Gemini</option><option>GitHub Copilot</option><option>Windsurf</option><option>Perplexity</option><option>Plain</option></select></label></section>
+<section class="panes" aria-label="Prompt editor">
+<div class="panel left">
+<div class="head"><h2>Your words</h2><button id="clear" class="link">Clear</button></div>
+<textarea id="source" aria-label="Your words" maxlength="8500" spellcheck="false" placeholder="What’s going wrong? Include anything you want to keep unchanged."></textarea>
+<div class="meta"><span id="words">0 words</span><button class="link" id="attach">+ Add reference</button></div>
+<textarea id="ref" aria-label="Reference" maxlength="3500" placeholder="Paste a reference, error message or code excerpt…" hidden></textarea>
+<div class="foot"><button id="record"><svg width="19" height="19" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="1.9" stroke-linecap="round"><rect x="9" y="2" width="6" height="13" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v4m-4 0h8"/></svg><span id="recLabel">Record</span></button><select id="lang" aria-label="Spoken language"><option value="auto">Auto language</option><option value="en">English</option><option value="hi">Hindi</option></select><select id="denoise" aria-label="Noise reduction"><option value="standard">Standard audio</option><option value="spectral">Extra noise reduction</option></select><button id="discard" class="link" hidden>Discard</button><canvas width="176" height="68" id="meter" aria-label="Microphone level"></canvas></div>
+</div>
+<div class="panel right"><div class="head"><h2>Master prompt</h2><span id="status" role="status">Waiting for input</span></div>
+<textarea id="result" aria-label="Master prompt" maxlength="15000" placeholder="Your live draft will appear here." spellcheck="false" readonly></textarea>
+<div class="meta"><span id="speed"></span><div class="row"><button class="link" id="adopt" hidden>Use edit as source</button><button class="link" id="edit" disabled>Edit draft</button></div></div>
+<div class="foot"><button id="polish" class="secondary" disabled>AI polish</button><button id="review" disabled>Review &amp; copy <span aria-hidden="true">→</span></button></div></div>
+</section>
+<div id="notice" role="status"></div>
+<div id="examples"><span>Try an example</span><button>Hinglish correction</button><button>Layout shift</button><button>Unclear request</button></div>
+<div id="notes"></div><div id="hints"></div><section class="info" id="coach" hidden aria-label="Optional prompt coaching"><b>Prompt coach</b><p class="coach-description">Optional suggestions. Your prompt is not changed automatically.</p><div id="coachItems"></div></section>
+<section class="info" id="ask" hidden><b id="question"></b><div class="row"><input id="answer" placeholder="Add a detail…" aria-label="Clarification"><button id="resolve">Add detail</button></div></section>
+<footer><span id="models"></span><span>Local session · No automatic sending</span></footer>
+</main>
+<dialog id="modal"><div class="head"><h2 id="title"></h2><button id="close" class="link">Close</button></div><div id="detail"></div><div id="comparison"></div><div class="end"><button id="action">Copy prompt</button></div></dialog>
+</body></html>

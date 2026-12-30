@@ -1,0 +1,320 @@
+{
+  "ready": true,
+  "missing": [],
+  "incompatible": [],
+  "versions": {
+    "rustc": "rustc 1.101.0 (4fe83d837 2026-12-22)",
+    "cargo": "cargo 1.101.0 (6b5fa4792 2026-12-16)",
+    "node": "v24.24.0",
+    "python3": "Python 3.12.16",
+    "openssl": "OpenSSL 3.5.10 1 Dec 2026 (Library: OpenSSL 3.5.10 1 Dec 2026)",
+    "sha256sum": "sha256sum (GNU coreutils) 9.7",
+    "gcc": "gcc (Debian 14.2.0-19) 14.2.0"
+  },
+  "platform": "Linux",
+  "architecture": "x86_64",
+  "blood_available": true,
+  "gpu_utility_available": false,
+  "chromium_command_available": true,
+  "network_used": false
+}
+   Compiling rage-translator v0.2.0 (/workspace/scratch/5333bf068c3d/verify-v034/source)
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 2.96s
+     Running unittests src/main.rs (target/debug/build/rage-translator/759db6e18476446b/out/rage_translator-759db6e18476446b)
+
+running 42 tests
+test audio::tests::truncated ... ok
+test coach::tests::risk ... ok
+test coach::tests::scoped_bug ... ok
+test coach::tests::no_phantom_reference ... ok
+test coach_model::tests::short_abstains ... ok
+test coach::tests::empty ... ok
+test engine::tests::ambiguity ... ok
+test denoise::tests::fft_roundtrip ... ok
+test engine::tests::apostrophes ... ok
+test engine::tests::broad_scope ... ok
+test engine::tests::condition_loss ... ok
+test engine::tests::change ... ok
+test engine::tests::indentation ... ok
+test engine::tests::literal_protection ... ok
+test engine::tests::negation ... ok
+test engine::tests::number_order ... ok
+test audio::evidence_tests::modulation_retained ... ok
+test engine::tests::timing ... ok
+test engine::tests::unicode ... ok
+test formats::tests::unique_and_known ... ok
+test intent::tests::proposals_are_not_approvals ... ok
+test intent::tests::same ... ok
+test intent::tests::ordered_clauses ... ok
+test jobs::tests::clone_shares_signal ... ok
+test intent::tests::swaps ... ok
+test jobs::tests::replacement_is_distinct ... ok
+test intent::tests::unprotected_intent ... ok
+test platform::tests::independent_os_entropy ... ok
+test transport_syntax_tests::strict_draft_fields ... ok
+test jobs::tests::initial_live_then_cancelled ... ok
+test transport_syntax_tests::strict_length ... ok
+test voice_stream::tests::cancellation_lease ... ok
+test voice_stream::tests::sequence_and_length ... ok
+test voice_stream::tests::missing_tail ... ok
+test audio::evidence_tests::stationary_and_silence ... ok
+test voice_stream::tests::unstable_hypothesis ... ok
+test coach_model::tests::frozen_python_rust_parity ... ok
+test config::tests::helper_pins ... ok
+test voice_stream::tests::limit ... ok
+test denoise::tests::stationary_noise_reduction ... ok
+test config::tests::bundled_asr_pinned ... ok
+test denoise::tests::bounded_and_silence ... ok
+
+test result: ok. 42 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.76s
+
+     Running tests/guard.rs (target/debug/build/rage-translator/73bdb20d5203298b/out/guard-73bdb20d5203298b)
+
+running 5 tests
+test tests::a_gap_blocks_later_passes ... ok
+test tests::no_delivery_after_cancel_or_blur ... ok
+test tests::success_is_reachable_and_terminal ... ok
+test tests::new_revision_loses_authority ... ok
+test tests::all_reference_transitions ... ok
+
+test result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Compiling rage-translator v0.2.0 (/workspace/scratch/5333bf068c3d/verify-v034/source)
+    Finished `release` profile [optimized] target(s) in 3.31s
+500 drafts passed, 8 clients. Local HTTP p50 6.15 ms, p95 16.02 ms. Invalid token rejected.
+{
+  "binary": "0.2-dev",
+  "candidate": true,
+  "checks": [
+    {
+      "id": "positive_before",
+      "passed": true
+    },
+    {
+      "id": "wrong_host",
+      "status": "closed",
+      "passed": true
+    },
+    {
+      "id": "missing_host",
+      "status": "closed",
+      "passed": true
+    },
+    {
+      "id": "duplicate_host",
+      "status": "closed",
+      "passed": true
+    },
+    {
+      "id": "duplicate_origin",
+      "status": "closed",
+      "passed": true
+    },
+    {
+      "id": "duplicate_token",
+      "status": "closed",
+      "passed": true
+    },
+    {
+      "id": "duplicate_length",
+      "status": "closed",
+      "passed": true
+    },
+    {
+      "id": "wrong_origin",
+      "status": 403,
+      "passed": true
+    },
+    {
+      "id": "wrong_token",
+      "status": 403,
+      "passed": true
+    },
+    {
+      "id": "transfer_encoding",
+      "status": "closed",
+      "passed": true
+    },
+    {
+      "id": "malformed_header",
+      "status": "closed",
+      "passed": true
+    },
+    {
+      "id": "header_whitespace",
+      "status": "closed",
+      "passed": true
+    },
+    {
+      "id": "huge_header",
+      "status": "closed",
+      "passed": true
+    },
+    {
+      "id": "missing_length",
+      "status": 413,
+      "passed": true
+    },
+    {
+      "id": "huge_length",
+      "status": 413,
+      "passed": true
+    },
+    {
+      "id": "signed_length",
+      "status": 413,
+      "passed": true
+    },
+    {
+      "id": "unknown_target",
+      "status": 422,
+      "passed": true
+    },
+    {
+      "id": "extra_draft_field",
+      "status": 422,
+      "passed": true
+    },
+    {
+      "id": "missing_draft_field",
+      "status": 422,
+      "passed": true
+    },
+    {
+      "id": "truncated_body",
+      "status": "closed",
+      "passed": true
+    },
+    {
+      "id": "invalid_utf8",
+      "status": 422,
+      "passed": true
+    },
+    {
+      "id": "get_with_body",
+      "status": "closed",
+      "passed": true
+    },
+    {
+      "id": "invalid_http_version",
+      "status": "closed",
+      "passed": true
+    },
+    {
+      "id": "saturation_bound",
+      "status": 503,
+      "passed": true
+    },
+    {
+      "id": "recovery_after_saturation",
+      "passed": true
+    }
+  ],
+  "passed": 25,
+  "total": 25,
+  "gate_passed": true
+}
+{
+  "schema": 1,
+  "binary": "0.2-dev",
+  "binary_sha256": "6cbf794c34f85a91b13d552f6393eeb72cd155d90dfa19b104de9dab35a749cf",
+  "platform": "Linux",
+  "architecture": "x86_64",
+  "scope": "deterministic authenticated localhost HTTP round trip; not AI, ASR or semantic quality",
+  "warmup_passed": true,
+  "scenarios": [
+    {
+      "expected": 100,
+      "completed": 100,
+      "outcomes": {
+        "ok": 100,
+        "wrong": 0,
+        "timeout": 0,
+        "busy": 0,
+        "http_error": 0,
+        "transport_error": 0,
+        "deadline": 0
+      },
+      "p50_ms": 0.698,
+      "p95_ms": 3.178,
+      "p99_ms": 5.259,
+      "p95_limit_ms": 25,
+      "p99_limit_ms": 150,
+      "passed": true,
+      "id": "single",
+      "workers": 1,
+      "elapsed_ms": 124.6,
+      "successful_requests_per_second": 802.55
+    },
+    {
+      "expected": 300,
+      "completed": 300,
+      "outcomes": {
+        "ok": 300,
+        "wrong": 0,
+        "timeout": 0,
+        "busy": 0,
+        "http_error": 0,
+        "transport_error": 0,
+        "deadline": 0
+      },
+      "p50_ms": 8.557,
+      "p95_ms": 26.582,
+      "p99_ms": 53.009,
+      "p95_limit_ms": 25,
+      "p99_limit_ms": 150,
+      "passed": false,
+      "id": "parallel8",
+      "workers": 8,
+      "elapsed_ms": 446.92,
+      "successful_requests_per_second": 671.27
+    },
+    {
+      "expected": 500,
+      "completed": 500,
+      "outcomes": {
+        "ok": 500,
+        "wrong": 0,
+        "timeout": 0,
+        "busy": 0,
+        "http_error": 0,
+        "transport_error": 0,
+        "deadline": 0
+      },
+      "p50_ms": 15.046,
+      "p95_ms": 55.14,
+      "p99_ms": 75.412,
+      "p95_limit_ms": 75,
+      "p99_limit_ms": 250,
+      "passed": true,
+      "id": "parallel16",
+      "workers": 16,
+      "elapsed_ms": 667.31,
+      "successful_requests_per_second": 749.28
+    },
+    {
+      "expected": 240,
+      "completed": 240,
+      "outcomes": {
+        "ok": 240,
+        "wrong": 0,
+        "timeout": 0,
+        "busy": 0,
+        "http_error": 0,
+        "transport_error": 0,
+        "deadline": 0
+      },
+      "p50_ms": 6.019,
+      "p95_ms": 24.085,
+      "p99_ms": 36.598,
+      "p95_limit_ms": 75,
+      "p99_limit_ms": 250,
+      "passed": true,
+      "session_lifecycle_passed": true,
+      "id": "session8",
+      "workers": 8,
+      "elapsed_ms": 290.85
+    }
+  ],
+  "gate_passed": false
+}

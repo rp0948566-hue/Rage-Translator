@@ -1,0 +1,132 @@
+{
+  "binary": "legacy preview",
+  "candidate": false,
+  "checks": [
+    {
+      "id": "positive_before",
+      "passed": true
+    },
+    {
+      "id": "wrong_host",
+      "status": "closed",
+      "passed": true
+    },
+    {
+      "id": "missing_host",
+      "status": "closed",
+      "passed": true
+    },
+    {
+      "id": "duplicate_host",
+      "status": 200,
+      "passed": false
+    },
+    {
+      "id": "duplicate_origin",
+      "status": 200,
+      "passed": false
+    },
+    {
+      "id": "duplicate_token",
+      "status": 200,
+      "passed": false
+    },
+    {
+      "id": "duplicate_length",
+      "status": 200,
+      "passed": false
+    },
+    {
+      "id": "wrong_origin",
+      "status": 403,
+      "passed": true
+    },
+    {
+      "id": "wrong_token",
+      "status": 403,
+      "passed": true
+    },
+    {
+      "id": "transfer_encoding",
+      "status": 200,
+      "passed": false
+    },
+    {
+      "id": "malformed_header",
+      "status": 200,
+      "passed": false
+    },
+    {
+      "id": "header_whitespace",
+      "status": 200,
+      "passed": false
+    },
+    {
+      "id": "huge_header",
+      "status": 200,
+      "passed": false
+    },
+    {
+      "id": "missing_length",
+      "status": 413,
+      "passed": true
+    },
+    {
+      "id": "huge_length",
+      "status": 413,
+      "passed": true
+    },
+    {
+      "id": "signed_length",
+      "status": 200,
+      "passed": false
+    },
+    {
+      "id": "unknown_target",
+      "status": 200,
+      "passed": false
+    },
+    {
+      "id": "extra_draft_field",
+      "status": 200,
+      "passed": false
+    },
+    {
+      "id": "missing_draft_field",
+      "status": 200,
+      "passed": false
+    },
+    {
+      "id": "truncated_body",
+      "status": "closed",
+      "passed": true
+    },
+    {
+      "id": "invalid_utf8",
+      "status": 422,
+      "passed": true
+    },
+    {
+      "id": "get_with_body",
+      "status": 200,
+      "passed": false
+    },
+    {
+      "id": "invalid_http_version",
+      "status": 200,
+      "passed": false
+    },
+    {
+      "id": "saturation_bound",
+      "status": 503,
+      "passed": true
+    },
+    {
+      "id": "recovery_after_saturation",
+      "passed": true
+    }
+  ],
+  "passed": 11,
+  "total": 25,
+  "gate_passed": false
+}

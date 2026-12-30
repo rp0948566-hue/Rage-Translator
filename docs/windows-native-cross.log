@@ -1,0 +1,82 @@
+   Compiling rage-translator v0.2.0 (/workspace/scratch/5333bf068c3d/candidate)
+warning: constant `AI_DIGEST` is never used
+ --> src/config.rs:5:7
+  |
+5 | const AI_DIGEST:&str="6a1a2eb6d15622bf3c96857206351ba97e1af16c30d7a74ee38970e434e9407e";
+  |       ^^^^^^^^^
+  |
+  = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default
+
+warning: constant `AI_HELPER_DIGEST` is never used
+ --> src/config.rs:6:7
+  |
+6 | const AI_HELPER_DIGEST:&str="061f22592aec7cb709044e65609155b2e00722863d4d8da9fccc06d4b3c23583";
+  |       ^^^^^^^^^^^^^^^^
+
+warning: constant `ASR_HELPER_DIGEST` is never used
+ --> src/config.rs:7:7
+  |
+7 | const ASR_HELPER_DIGEST:&str="724fe49eb89fbdfdaf323e54dfab268ce4d02cfe7e386ed175f5e1d62ab58cd0";
+  |       ^^^^^^^^^^^^^^^^^
+
+warning: constant `ASR_DIGEST` is never used
+ --> src/config.rs:8:7
+  |
+8 | const ASR_DIGEST:&str="be07e048e1e599ad46341c8d2a135645097a538221678b7acdd1b1919c6e1b21";
+  |       ^^^^^^^^^^
+
+warning: struct `Fingerprint` is never constructed
+  --> src/config.rs:10:8
+   |
+10 | struct Fingerprint {len:u64,modified:SystemTime,#[cfg(unix)] dev:u64,#[cfg(unix)] ino:u64,#[cfg(unix)] ctime:i64,#[cfg(unix)] ctime_...
+   |        ^^^^^^^^^^^
+
+warning: function `fingerprint` is never used
+  --> src/config.rs:11:4
+   |
+11 | fn fingerprint(path:&Path)->Option<Fingerprint>{
+   |    ^^^^^^^^^^^
+
+warning: struct `Model` is never constructed
+  --> src/config.rs:17:8
+   |
+17 | struct Model {path:PathBuf,fingerprint:Fingerprint}
+   |        ^^^^^
+
+warning: associated items `verify` and `unchanged` are never used
+  --> src/config.rs:19:8
+   |
+18 | impl Model{
+   | ---------- associated items in this implementation
+19 |     fn verify(path:&str,digest:&str)->Option<Self>{
+   |        ^^^^^^
+...
+26 |     fn unchanged(&self)->bool{fingerprint(&self.path).as_ref()==Some(&self.fingerprint)}
+   |        ^^^^^^^^^
+
+warning: static `AI` is never used
+  --> src/config.rs:28:8
+   |
+28 | static AI:OnceLock<Option<Model>>=OnceLock::new();
+   |        ^^
+
+warning: static `ASR` is never used
+  --> src/config.rs:29:8
+   |
+29 | static ASR:OnceLock<Option<Model>>=OnceLock::new();
+   |        ^^^
+
+warning: static `AI_HELPER` is never used
+  --> src/config.rs:30:8
+   |
+30 | static AI_HELPER:OnceLock<Option<Model>>=OnceLock::new();
+   |        ^^^^^^^^^
+
+warning: static `ASR_HELPER` is never used
+  --> src/config.rs:31:8
+   |
+31 | static ASR_HELPER:OnceLock<Option<Model>>=OnceLock::new();
+   |        ^^^^^^^^^^
+
+warning: `rage-translator` (bin "rage-translator") generated 12 warnings
+    Finished `release` profile [optimized] target(s) in 3.97s

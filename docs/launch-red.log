@@ -1,0 +1,23 @@
+.....EE......
+======================================================================
+ERROR: test_launch_is_explicit_and_verified (__main__.Updates.test_launch_is_explicit_and_verified)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/5333bf068c3d/candidate/tests/test_updates.py", line 76, in test_launch_is_explicit_and_verified
+    self.assertEqual(update.launch_current(self.root,self.public,host="Windows",launcher=fake),123)
+                     ^^^^^^^^^^^^^^^^^^^^^
+AttributeError: module 'update' has no attribute 'launch_current'
+
+======================================================================
+ERROR: test_launch_on_wrong_host_refused (__main__.Updates.test_launch_on_wrong_host_refused)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/5333bf068c3d/candidate/tests/test_updates.py", line 83, in test_launch_on_wrong_host_refused
+    with self.assertRaises(ValueError):update.launch_current(self.root,self.public,host="Linux",launcher=lambda _:self.fail("Unexpected spawn"))
+                                       ^^^^^^^^^^^^^^^^^^^^^
+AttributeError: module 'update' has no attribute 'launch_current'
+
+----------------------------------------------------------------------
+Ran 13 tests in 1.368s
+
+FAILED (errors=2)

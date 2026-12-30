@@ -1,0 +1,138 @@
+{
+  "schema": 1,
+  "source_sha256": "ca1a8d8a02efe3f659ac776bf0b1b3d3cd544cc3a5f3a732588a7da37dad3882",
+  "new_binary_sha256": null,
+  "binary_retained": false,
+  "checks": [
+    {
+      "id": "signed_pack_checks",
+      "status": "pass",
+      "exit_code": 0,
+      "duration_ms": 569
+    },
+    {
+      "id": "toolchain_doctor_checks",
+      "status": "pass",
+      "exit_code": 0,
+      "duration_ms": 116
+    },
+    {
+      "id": "audio_worklet_checks",
+      "status": "pass",
+      "exit_code": 0,
+      "duration_ms": 419
+    },
+    {
+      "id": "trainer_evaluator_checks",
+      "status": "pass",
+      "exit_code": 0,
+      "duration_ms": 71
+    },
+    {
+      "id": "qualification_checks",
+      "status": "pass",
+      "exit_code": 0,
+      "duration_ms": 1135
+    },
+    {
+      "id": "holdout_gate_checks",
+      "status": "pass",
+      "exit_code": 0,
+      "duration_ms": 172
+    },
+    {
+      "id": "distribution_checks",
+      "status": "pass",
+      "exit_code": 0,
+      "duration_ms": 126
+    },
+    {
+      "id": "windows_build_checks",
+      "status": "pass",
+      "exit_code": 0,
+      "duration_ms": 218
+    },
+    {
+      "id": "transport_harness_checks",
+      "status": "pass",
+      "exit_code": 0,
+      "duration_ms": 176
+    },
+    {
+      "id": "signed_update_checks",
+      "status": "pass",
+      "exit_code": 0,
+      "duration_ms": 1857
+    },
+    {
+      "id": "profile_registry_checks",
+      "status": "pass",
+      "exit_code": 0,
+      "duration_ms": 121
+    },
+    {
+      "id": "performance_harness_checks",
+      "status": "pass",
+      "exit_code": 0,
+      "duration_ms": 168
+    },
+    {
+      "id": "toolchain_ready",
+      "status": "fail",
+      "exit_code": 1,
+      "duration_ms": 64
+    },
+    {
+      "id": "native_build",
+      "status": "blocked",
+      "reason": "Required toolchain not ready."
+    },
+    {
+      "id": "coach_holdout",
+      "status": "blocked",
+      "reason": "Fresh native build required."
+    },
+    {
+      "id": "semantic_quality",
+      "status": "blocked",
+      "reason": "Independent blinded semantic and adversarial evaluations not implemented."
+    },
+    {
+      "id": "streaming_voice",
+      "status": "blocked",
+      "reason": "Production streaming partials, noise and competing-speaker tests not implemented."
+    },
+    {
+      "id": "target_gpu_latency",
+      "status": "blocked",
+      "reason": "Resident GPU inference, resource pressure and sustained target-laptop latency unverified."
+    },
+    {
+      "id": "blood_runtime",
+      "status": "blocked",
+      "reason": "Blood compiler/runtime and differential testing unverified."
+    },
+    {
+      "id": "cross_platform_adapters",
+      "status": "blocked",
+      "reason": "Native Linux, Windows, macOS and editor adapter qualification incomplete."
+    },
+    {
+      "id": "security_audit",
+      "status": "blocked",
+      "reason": "Independent security assessment and production signing/rollback controls incomplete."
+    },
+    {
+      "id": "training",
+      "status": "blocked",
+      "reason": "No trained weights or licensed real-world evaluation corpus verified."
+    },
+    {
+      "id": "packaging",
+      "status": "blocked",
+      "reason": "Install/upgrade/uninstall and signed production distribution unqualified."
+    }
+  ],
+  "release_ready": false,
+  "scope": "Local diagnostic, not a signature or production attestation."
+}

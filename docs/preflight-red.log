@@ -1,0 +1,48 @@
+FFFFF
+======================================================================
+FAIL: test_missing_fails (__main__.Preflight.test_missing_fails)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/5333bf068c3d/candidate/tests/test_preflight.py", line 11, in test_missing_fails
+    report=m.assess(values);self.assertFalse(report['ready']);self.assertEqual(len(report['missing']),len(m.REQUIRED))
+                                                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 0 != 7
+
+======================================================================
+FAIL: test_no_guessing_version (__main__.Preflight.test_no_guessing_version)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/5333bf068c3d/candidate/tests/test_preflight.py", line 20, in test_no_guessing_version
+    self.assertIn('rustc',m.assess(vals)['incompatible'])
+AssertionError: 'rustc' not found in []
+
+======================================================================
+FAIL: test_old_rust_fails (__main__.Preflight.test_old_rust_fails)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/5333bf068c3d/candidate/tests/test_preflight.py", line 14, in test_old_rust_fails
+    r=m.assess(vals);self.assertFalse(r['ready']);self.assertIn('rustc',r['incompatible'])
+                                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 'rustc' not found in []
+
+======================================================================
+FAIL: test_supported (__main__.Preflight.test_supported)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/5333bf068c3d/candidate/tests/test_preflight.py", line 17, in test_supported
+    r=m.assess(vals);self.assertTrue(r['ready']);self.assertEqual(r['missing'],[])
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: False is not true
+
+======================================================================
+FAIL: test_version (__main__.Preflight.test_version)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/5333bf068c3d/candidate/tests/test_preflight.py", line 6, in test_version
+    self.assertEqual(m.version_tuple('rustc 1.85.0 (abc)'),(1,85,0))
+AssertionError: None != (1, 85, 0)
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.001s
+
+FAILED (failures=5)

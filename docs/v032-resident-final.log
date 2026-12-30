@@ -1,0 +1,17 @@
+{
+  "resident_seconds": [
+    1.368551964000062,
+    1.2502875509999285,
+    1.3786078020000332
+  ],
+  "cli_seconds": [
+    0.9453046959999938,
+    1.3169366940001055,
+    1.0802629190000061
+  ],
+  "outputs_identical_to_cli": true,
+  "same_worker_three_requests": true,
+  "independent_decode_no_carryover_on_fixture": true,
+  "crash_fails_closed_then_restores": true,
+  "scope": "two synthetic speech utterances, Tiny model on Linux CPU; not full accuracy or GPU qualification"
+}

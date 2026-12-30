@@ -1,0 +1,63 @@
+{
+  "passed": 5,
+  "total": 8,
+  "cases": [
+    {
+      "id": "e2234608d0eba9d9",
+      "family": "conditions",
+      "passed": true,
+      "errors": []
+    },
+    {
+      "id": "5f85773f09df900a",
+      "family": "conditions",
+      "passed": true,
+      "errors": []
+    },
+    {
+      "id": "b6d24fd9c1fe5209",
+      "family": "conditions",
+      "passed": true,
+      "errors": []
+    },
+    {
+      "id": "b56c0ee9df2329da",
+      "family": "gamefeel",
+      "passed": false,
+      "errors": [
+        "missing protected fragment: Do not change gravity."
+      ]
+    },
+    {
+      "id": "caff50236f1a254d",
+      "family": "reference",
+      "passed": true,
+      "errors": []
+    },
+    {
+      "id": "f9961b85fbf55430",
+      "family": "destructive",
+      "passed": false,
+      "errors": [
+        "wrong state"
+      ]
+    },
+    {
+      "id": "7df68eb84a80832e",
+      "family": "destructive",
+      "passed": false,
+      "errors": [
+        "wrong state"
+      ]
+    },
+    {
+      "id": "40593c12285217e8",
+      "family": "quantity",
+      "passed": true,
+      "errors": []
+    }
+  ],
+  "semantic_equivalence": "not_measured",
+  "binary": "Rage Translator 0.1",
+  "route": "deterministic draft, not optional AI inference"
+}

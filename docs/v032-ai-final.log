@@ -1,0 +1,3 @@
+{'case': 1, 'status': 200, 'seconds': 6.681352814999855, 'changed': True, 'untrusted_suggestion_denied_approval': True, 'canonical_copy_unchanged': True}
+{'case': 2, 'status': 200, 'seconds': 4.884223772000041, 'changed': True, 'untrusted_suggestion_denied_approval': True, 'canonical_copy_unchanged': True}
+{'case': 3, 'status': 422, 'seconds': 4.718610203000026, 'changed': False, 'canonical_copy_unchanged': True}

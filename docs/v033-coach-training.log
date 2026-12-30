@@ -1,0 +1,36 @@
+{
+  "train_rows": 432,
+  "holdout_rows": 72,
+  "passed": 54,
+  "per_label": {
+    "none": {
+      "passed": 8,
+      "total": 12
+    },
+    "repro": {
+      "passed": 7,
+      "total": 12
+    },
+    "scope": {
+      "passed": 4,
+      "total": 12
+    },
+    "reference": {
+      "passed": 11,
+      "total": 12
+    },
+    "verification": {
+      "passed": 12,
+      "total": 12
+    },
+    "risk": {
+      "passed": 12,
+      "total": 12
+    }
+  },
+  "advisory_margin_threshold": 4096,
+  "accepted": 24,
+  "accepted_correct": 24,
+  "scope": "original synthetic distinct template families; classifier routing only, not independent semantic task outcomes",
+  "model_sha256": "08fadeb50c2865d2607837d416a1c4ac624260bd537533a0eb201a8772316be9"
+}

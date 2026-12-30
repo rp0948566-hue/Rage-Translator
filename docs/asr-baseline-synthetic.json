@@ -1,0 +1,71 @@
+{
+  "cases": [
+    {
+      "fixture": 0,
+      "status": 200,
+      "seconds": 0.6085329719999208,
+      "audio_seconds": 2.23,
+      "word_errors": 0,
+      "reference_words": 6,
+      "noise_hallucination": false
+    },
+    {
+      "fixture": 1,
+      "status": 200,
+      "seconds": 0.4559193110000024,
+      "audio_seconds": 2.19,
+      "word_errors": 3,
+      "reference_words": 4,
+      "noise_hallucination": false
+    },
+    {
+      "fixture": 2,
+      "status": 200,
+      "seconds": 0.5655761199999461,
+      "audio_seconds": 3.41,
+      "word_errors": 3,
+      "reference_words": 9,
+      "noise_hallucination": false
+    },
+    {
+      "fixture": 3,
+      "status": 200,
+      "seconds": 0.44698347899998225,
+      "audio_seconds": 2.16,
+      "word_errors": 1,
+      "reference_words": 5,
+      "noise_hallucination": false
+    },
+    {
+      "fixture": 4,
+      "status": 200,
+      "seconds": 0.45926313199993274,
+      "audio_seconds": 3.0,
+      "word_errors": 1,
+      "reference_words": 0,
+      "noise_hallucination": true
+    },
+    {
+      "fixture": 5,
+      "status": 200,
+      "seconds": 0.7032427310000458,
+      "audio_seconds": 3.0,
+      "word_errors": 2,
+      "reference_words": 0,
+      "noise_hallucination": true
+    },
+    {
+      "fixture": 6,
+      "status": 200,
+      "seconds": 0.5493204200000719,
+      "audio_seconds": 3.0,
+      "word_errors": 2,
+      "reference_words": 0,
+      "noise_hallucination": true
+    }
+  ],
+  "successful": 7,
+  "total": 7,
+  "streaming_partial_latency": "unmeasured",
+  "target_gpu": "unverified"
+}

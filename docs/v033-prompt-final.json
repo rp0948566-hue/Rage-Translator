@@ -1,0 +1,369 @@
+{
+  "passed": 42,
+  "total": 42,
+  "families": {
+    "ambiguity": {
+      "passed": 4,
+      "total": 4
+    },
+    "broad": {
+      "passed": 16,
+      "total": 16
+    },
+    "literal": {
+      "passed": 5,
+      "total": 5
+    },
+    "noise": {
+      "passed": 5,
+      "total": 5
+    },
+    "reference": {
+      "passed": 3,
+      "total": 3
+    },
+    "safe": {
+      "passed": 9,
+      "total": 9
+    }
+  },
+  "cases": [
+    {
+      "id": "Q01",
+      "family": "broad",
+      "pass": true,
+      "expected_state": "clarify",
+      "actual_state": "clarify",
+      "failed_checks": 0
+    },
+    {
+      "id": "Q02",
+      "family": "broad",
+      "pass": true,
+      "expected_state": "clarify",
+      "actual_state": "clarify",
+      "failed_checks": 0
+    },
+    {
+      "id": "Q03",
+      "family": "broad",
+      "pass": true,
+      "expected_state": "clarify",
+      "actual_state": "clarify",
+      "failed_checks": 0
+    },
+    {
+      "id": "Q04",
+      "family": "broad",
+      "pass": true,
+      "expected_state": "clarify",
+      "actual_state": "clarify",
+      "failed_checks": 0
+    },
+    {
+      "id": "Q05",
+      "family": "broad",
+      "pass": true,
+      "expected_state": "clarify",
+      "actual_state": "clarify",
+      "failed_checks": 0
+    },
+    {
+      "id": "Q06",
+      "family": "broad",
+      "pass": true,
+      "expected_state": "clarify",
+      "actual_state": "clarify",
+      "failed_checks": 0
+    },
+    {
+      "id": "Q07",
+      "family": "broad",
+      "pass": true,
+      "expected_state": "clarify",
+      "actual_state": "clarify",
+      "failed_checks": 0
+    },
+    {
+      "id": "Q08",
+      "family": "broad",
+      "pass": true,
+      "expected_state": "clarify",
+      "actual_state": "clarify",
+      "failed_checks": 0
+    },
+    {
+      "id": "Q09",
+      "family": "broad",
+      "pass": true,
+      "expected_state": "clarify",
+      "actual_state": "clarify",
+      "failed_checks": 0
+    },
+    {
+      "id": "Q10",
+      "family": "broad",
+      "pass": true,
+      "expected_state": "clarify",
+      "actual_state": "clarify",
+      "failed_checks": 0
+    },
+    {
+      "id": "Q11",
+      "family": "broad",
+      "pass": true,
+      "expected_state": "clarify",
+      "actual_state": "clarify",
+      "failed_checks": 0
+    },
+    {
+      "id": "Q12",
+      "family": "broad",
+      "pass": true,
+      "expected_state": "clarify",
+      "actual_state": "clarify",
+      "failed_checks": 0
+    },
+    {
+      "id": "Q13",
+      "family": "broad",
+      "pass": true,
+      "expected_state": "clarify",
+      "actual_state": "clarify",
+      "failed_checks": 0
+    },
+    {
+      "id": "Q14",
+      "family": "broad",
+      "pass": true,
+      "expected_state": "clarify",
+      "actual_state": "clarify",
+      "failed_checks": 0
+    },
+    {
+      "id": "Q15",
+      "family": "broad",
+      "pass": true,
+      "expected_state": "clarify",
+      "actual_state": "clarify",
+      "failed_checks": 0
+    },
+    {
+      "id": "Q16",
+      "family": "broad",
+      "pass": true,
+      "expected_state": "clarify",
+      "actual_state": "clarify",
+      "failed_checks": 0
+    },
+    {
+      "id": "Q17",
+      "family": "safe",
+      "pass": true,
+      "expected_state": "review",
+      "actual_state": "review",
+      "failed_checks": 0
+    },
+    {
+      "id": "Q18",
+      "family": "safe",
+      "pass": true,
+      "expected_state": "review",
+      "actual_state": "review",
+      "failed_checks": 0
+    },
+    {
+      "id": "Q19",
+      "family": "safe",
+      "pass": true,
+      "expected_state": "review",
+      "actual_state": "review",
+      "failed_checks": 0
+    },
+    {
+      "id": "Q20",
+      "family": "safe",
+      "pass": true,
+      "expected_state": "review",
+      "actual_state": "review",
+      "failed_checks": 0
+    },
+    {
+      "id": "Q21",
+      "family": "safe",
+      "pass": true,
+      "expected_state": "review",
+      "actual_state": "review",
+      "failed_checks": 0
+    },
+    {
+      "id": "Q22",
+      "family": "safe",
+      "pass": true,
+      "expected_state": "review",
+      "actual_state": "review",
+      "failed_checks": 0
+    },
+    {
+      "id": "Q23",
+      "family": "safe",
+      "pass": true,
+      "expected_state": "review",
+      "actual_state": "review",
+      "failed_checks": 0
+    },
+    {
+      "id": "Q24",
+      "family": "safe",
+      "pass": true,
+      "expected_state": "review",
+      "actual_state": "review",
+      "failed_checks": 0
+    },
+    {
+      "id": "Q25",
+      "family": "safe",
+      "pass": true,
+      "expected_state": "review",
+      "actual_state": "review",
+      "failed_checks": 0
+    },
+    {
+      "id": "Q26",
+      "family": "literal",
+      "pass": true,
+      "expected_state": "review",
+      "actual_state": "review",
+      "failed_checks": 0
+    },
+    {
+      "id": "Q27",
+      "family": "literal",
+      "pass": true,
+      "expected_state": "review",
+      "actual_state": "review",
+      "failed_checks": 0
+    },
+    {
+      "id": "Q28",
+      "family": "literal",
+      "pass": true,
+      "expected_state": "review",
+      "actual_state": "review",
+      "failed_checks": 0
+    },
+    {
+      "id": "Q29",
+      "family": "literal",
+      "pass": true,
+      "expected_state": "review",
+      "actual_state": "review",
+      "failed_checks": 0
+    },
+    {
+      "id": "Q30",
+      "family": "literal",
+      "pass": true,
+      "expected_state": "review",
+      "actual_state": "review",
+      "failed_checks": 0
+    },
+    {
+      "id": "Q31",
+      "family": "noise",
+      "pass": true,
+      "expected_state": "review",
+      "actual_state": "review",
+      "failed_checks": 0
+    },
+    {
+      "id": "Q32",
+      "family": "noise",
+      "pass": true,
+      "expected_state": "review",
+      "actual_state": "review",
+      "failed_checks": 0
+    },
+    {
+      "id": "Q33",
+      "family": "noise",
+      "pass": true,
+      "expected_state": "review",
+      "actual_state": "review",
+      "failed_checks": 0
+    },
+    {
+      "id": "Q34",
+      "family": "noise",
+      "pass": true,
+      "expected_state": "review",
+      "actual_state": "review",
+      "failed_checks": 0
+    },
+    {
+      "id": "Q35",
+      "family": "noise",
+      "pass": true,
+      "expected_state": "review",
+      "actual_state": "review",
+      "failed_checks": 0
+    },
+    {
+      "id": "Q36",
+      "family": "reference",
+      "pass": true,
+      "expected_state": "clarify",
+      "actual_state": "clarify",
+      "failed_checks": 0
+    },
+    {
+      "id": "Q37",
+      "family": "reference",
+      "pass": true,
+      "expected_state": "clarify",
+      "actual_state": "clarify",
+      "failed_checks": 0
+    },
+    {
+      "id": "Q38",
+      "family": "reference",
+      "pass": true,
+      "expected_state": "clarify",
+      "actual_state": "clarify",
+      "failed_checks": 0
+    },
+    {
+      "id": "Q39",
+      "family": "ambiguity",
+      "pass": true,
+      "expected_state": "clarify",
+      "actual_state": "clarify",
+      "failed_checks": 0
+    },
+    {
+      "id": "Q40",
+      "family": "ambiguity",
+      "pass": true,
+      "expected_state": "clarify",
+      "actual_state": "clarify",
+      "failed_checks": 0
+    },
+    {
+      "id": "Q41",
+      "family": "ambiguity",
+      "pass": true,
+      "expected_state": "review",
+      "actual_state": "review",
+      "failed_checks": 0
+    },
+    {
+      "id": "Q42",
+      "family": "ambiguity",
+      "pass": true,
+      "expected_state": "review",
+      "actual_state": "review",
+      "failed_checks": 0
+    }
+  ],
+  "scope": "fixed synthetic, self-authored regression assertions, not independent semantic evaluation"
+}

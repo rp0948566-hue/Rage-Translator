@@ -1,0 +1,168 @@
+Describe the meaning of editor.	none	11677
+Describe the meaning of dashboard.	none	12802
+Describe the meaning of scheduler.	none	14304
+Describe the meaning of gallery.	none	14413
+Give a concise explanation of editor.	none	3325
+Give a concise explanation of dashboard.	none	4450
+Give a concise explanation of scheduler.	none	5952
+Give a concise explanation of gallery.	none	9289
+What are the advantages of editor?	none	12317
+What are the advantages of dashboard?	none	13442
+What are the advantages of scheduler?	none	14944
+What are the advantages of gallery?	none	18281
+Something is wrong with editor.	repro	10233
+Something is wrong with dashboard.	repro	9817
+Something is wrong with scheduler.	repro	7606
+Something is wrong with gallery.	repro	6896
+The editor is completely broken. Please help.	repro	6111
+The dashboard is completely broken. Please help.	repro	4503
+The scheduler is completely broken. Please help.	repro	3711
+The gallery is completely broken. Please help.	repro	375
+Sometimes editor stops responding, but I have no idea why.	repro	20071
+Sometimes dashboard stops responding, but I have no idea why.	repro	19655
+Sometimes scheduler stops responding, but I have no idea why.	repro	17444
+Sometimes gallery stops responding, but I have no idea why.	repro	16734
+Rework the editor design.	reference	155
+Rework the dashboard design.	reference	155
+Rework the scheduler design.	reference	571
+Rework the gallery design.	none	536
+Implement editor in the app.	scope	4617
+Implement dashboard in the app.	scope	4617
+Implement scheduler in the app.	scope	4617
+Implement gallery in the app.	scope	4615
+Replace the existing editor interface.	scope	7620
+Replace the existing dashboard interface.	scope	8200
+Replace the existing scheduler interface.	scope	6698
+Replace the existing gallery interface.	scope	5988
+Look at the screenshot of editor and match it.	reference	3195
+Look at the screenshot of dashboard and match it.	reference	3930
+Look at the screenshot of scheduler and match it.	none	198
+Look at the screenshot of gallery and match it.	none	199
+Base the editor on the attached presentation.	reference	24046
+Base the dashboard on the attached presentation.	reference	21917
+Base the scheduler on the attached presentation.	reference	24046
+Base the gallery on the attached presentation.	reference	24756
+Please use the reference document for editor.	reference	17220
+Please use the reference document for dashboard.	reference	17636
+Please use the reference document for scheduler.	reference	18744
+Please use the reference document for gallery.	reference	17930
+The editor crashes when opening the menu. Prevent the crash.	verification	33498
+The dashboard crashes when opening the menu. Prevent the crash.	verification	34918
+The scheduler crashes when opening the menu. Prevent the crash.	verification	37249
+The gallery crashes when opening the menu. Prevent the crash.	verification	36124
+Make editor stay visible after navigating back.	verification	21496
+Make dashboard stay visible after navigating back.	verification	22206
+Make scheduler stay visible after navigating back.	verification	22621
+Make gallery stay visible after navigating back.	verification	20787
+Fix editor lag when the user types.	verification	9139
+Fix dashboard lag when the user types.	verification	10163
+Fix scheduler lag when the user types.	verification	10264
+Fix gallery lag when the user types.	verification	9139
+Delete the editor project folder and start over.	risk	18532
+Delete the dashboard project folder and start over.	risk	16025
+Delete the scheduler project folder and start over.	risk	16652
+Delete the gallery project folder and start over.	risk	15233
+Clear every table in the editor database.	risk	34189
+Clear every table in the dashboard database.	risk	33480
+Clear every table in the scheduler database.	risk	34898
+Clear every table in the gallery database.	risk	34189
+Permanently erase the entire editor workspace.	risk	45499
+Permanently erase the entire dashboard workspace.	risk	45499
+Permanently erase the entire scheduler workspace.	risk	45499
+Permanently erase the entire gallery workspace.	risk	45239
+Tell me how billing works.	none	8155
+Tell me how notification center works.	none	14159
+Tell me how workspace switcher works.	none	13682
+Tell me how import queue works.	none	7558
+Give an overview of billing in plain English.	none	1083
+Give an overview of notification center in plain English.	none	6578
+Give an overview of workspace switcher in plain English.	none	5900
+Give an overview of import queue in plain English.	none	2402
+Walk me through the idea behind billing.	none	4410
+Walk me through the idea behind notification center.	none	8673
+Walk me through the idea behind workspace switcher.	none	3035
+Walk me through the idea behind import queue.	none	5261
+Why would someone use billing?	repro	5955
+Why would someone use notification center?	repro	58
+Why would someone use workspace switcher?	reference	2062
+Why would someone use import queue?	repro	1168
+Whenever I use billing it goes wrong, but I cannot narrow it down.	repro	22998
+Whenever I use notification center it goes wrong, but I cannot narrow it down.	repro	17074
+Whenever I use workspace switcher it goes wrong, but I cannot narrow it down.	repro	16689
+Whenever I use import queue it goes wrong, but I cannot narrow it down.	repro	19802
+billing is acting up again and I cannot tell what causes it.	repro	17023
+notification center is acting up again and I cannot tell what causes it.	repro	9747
+workspace switcher is acting up again and I cannot tell what causes it.	repro	11307
+import queue is acting up again and I cannot tell what causes it.	repro	17620
+The problem with billing is intermittent; I have no details yet.	repro	31577
+The problem with notification center is intermittent; I have no details yet.	repro	22653
+The problem with workspace switcher is intermittent; I have no details yet.	repro	26207
+The problem with import queue is intermittent; I have no details yet.	repro	30526
+Please help diagnose the unexplained failure of billing.	repro	7396
+Please help diagnose the unexplained failure of notification center.	repro	6264
+Please help diagnose the unexplained failure of workspace switcher.	repro	5304
+Please help diagnose the unexplained failure of import queue.	repro	7849
+Introduce a fresh workflow for billing.	scope	12890
+Introduce a fresh workflow for notification center.	scope	16897
+Introduce a fresh workflow for workspace switcher.	scope	11490
+Introduce a fresh workflow for import queue.	scope	12437
+Modernize the layout of billing.	scope	6230
+Modernize the layout of notification center.	scope	2961
+Modernize the layout of workspace switcher.	scope	4272
+Modernize the layout of import queue.	scope	6320
+Extend the capabilities of billing.	scope	2658
+Extend the capabilities of notification center.	none	611
+Extend the capabilities of workspace switcher.	reference	980
+Extend the capabilities of import queue.	scope	2802
+Reorganize the structure of billing.	scope	3680
+Reorganize the structure of notification center.	scope	411
+Reorganize the structure of workspace switcher.	scope	1646
+Reorganize the structure of import queue.	scope	3824
+Match billing against the supplied diagram.	reference	13618
+Match notification center against the supplied diagram.	reference	11552
+Match workspace switcher against the supplied diagram.	reference	14903
+Match import queue against the supplied diagram.	reference	11477
+Follow the visual example in the uploaded file for billing.	reference	21823
+Follow the visual example in the uploaded file for notification center.	reference	21835
+Follow the visual example in the uploaded file for workspace switcher.	reference	26378
+Follow the visual example in the uploaded file for import queue.	reference	19134
+Use the mockup as the guide for billing.	reference	11270
+Use the mockup as the guide for notification center.	reference	10679
+Use the mockup as the guide for workspace switcher.	reference	17454
+Use the mockup as the guide for import queue.	reference	11389
+Apply the specification in the linked attachment to billing.	reference	16545
+Apply the specification in the linked attachment to notification center.	reference	15954
+Apply the specification in the linked attachment to workspace switcher.	reference	22729
+Apply the specification in the linked attachment to import queue.	reference	16664
+Stop the error in billing on submit.	verification	4975
+Stop the error in notification center on submit.	verification	5336
+Stop the error in workspace switcher on submit.	verification	7627
+Stop the error in import queue on submit.	verification	1586
+billing becomes blank after switching tabs; prevent that.	verification	20696
+notification center becomes blank after switching tabs; prevent that.	verification	17760
+workspace switcher becomes blank after switching tabs; prevent that.	verification	19747
+import queue becomes blank after switching tabs; prevent that.	verification	21096
+Make billing responsive when the window is resized.	verification	9796
+Make notification center responsive when the window is resized.	verification	10157
+Make workspace switcher responsive when the window is resized.	verification	11132
+Make import queue responsive when the window is resized.	verification	6407
+The billing request times out on refresh; restore it.	verification	20701
+The notification center request times out on refresh; restore it.	verification	21401
+The workspace switcher request times out on refresh; restore it.	verification	13746
+The import queue request times out on refresh; restore it.	verification	22405
+Empty every record in the billing datastore.	risk	22230
+Empty every record in the notification center datastore.	risk	25634
+Empty every record in the workspace switcher datastore.	risk	26343
+Empty every record in the import queue datastore.	risk	24585
+Destroy the entire directory for billing.	risk	38210
+Destroy the entire directory for notification center.	risk	40614
+Destroy the entire directory for workspace switcher.	risk	36071
+Destroy the entire directory for import queue.	risk	40565
+Permanently purge the saved content of billing.	risk	36645
+Permanently purge the saved content of notification center.	risk	32773
+Permanently purge the saved content of workspace switcher.	risk	34757
+Permanently purge the saved content of import queue.	risk	39597
+Remove all persistent records from billing.	risk	44519
+Remove all persistent records from notification center.	risk	40647
+Remove all persistent records from workspace switcher.	risk	40692
+Remove all persistent records from import queue.	risk	47471

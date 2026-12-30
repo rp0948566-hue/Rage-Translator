@@ -1,0 +1,10 @@
+[
+ {"id":"xqc-first","url":"https://www.youtube.com/watch?v=tYfRXRhD23I","access":"public video description","observed":"Initial AI-assisted prototype; use as a discovery pointer","training_rights":"not_verified","use":"research_only"},
+ {"id":"xqc-iteration","url":"https://www.youtube.com/watch?v=atwowo-Nebg","access":"public video description","observed":"Iterative feature work; chapters on building and game loop","training_rights":"not_verified","use":"research_only"},
+ {"id":"xqc-coaching","url":"https://aivideotranscript.com/video/xqc-assembles-the-avengers-of-ai-just-to-teach-him-how-to-C3nuKQN_JUE","access":"third-party auto-caption summary","observed":"Visual examples, technical vocabulary, debugging and project context; verify against recording before attributing individual statements","training_rights":"not_verified","use":"research_only"},
+ {"id":"xqc-release","url":"https://www.youtube.com/watch?v=3e-X-m9Hqm0","access":"public video description","observed":"Release preparation and improvement cycles","training_rights":"not_verified","use":"research_only"},
+ {"id":"xqc-hub","url":"https://www.youtube.com/watch?v=tfPjY-g26sI","access":"public video description","observed":"Agent management concept; no claim about quality","training_rights":"not_verified","use":"research_only"},
+ {"id":"agent-reach","url":"https://github.com/Panniantong/Agent-Reach/blob/main/agent_reach/skill/SKILL_en.md","access":"public documentation","observed":"Read-only public research routing; CLI not installed in build workspace","training_rights":"not_applicable","use":"research_only"},
+ {"id":"anthropic-harness","url":"https://www.anthropic.com/research/harness-design-long-running-apps","access":"primary publication","observed":"Separate planning, generation and evaluation; handoff artifacts","training_rights":"not_verified","use":"research_only"},
+ {"id":"reel","url":"https://www.instagram.com/reel/DhD5q5XsTYF/","access":"unavailable","observed":null,"training_rights":"not_verified","use":"excluded"}
+]

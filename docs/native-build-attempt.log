@@ -1,0 +1,302 @@
+{
+  "ready": true,
+  "missing": [],
+  "incompatible": [],
+  "versions": {
+    "rustc": "rustc 1.101.0 (4fe83d837 2026-12-22)",
+    "cargo": "cargo 1.101.0 (6b5fa4792 2026-12-16)",
+    "node": "v24.24.0",
+    "python3": "Python 3.12.16",
+    "openssl": "OpenSSL 3.5.10 1 Dec 2026 (Library: OpenSSL 3.5.10 1 Dec 2026)",
+    "sha256sum": "sha256sum (GNU coreutils) 9.7",
+    "gcc": "gcc (Debian 14.2.0-19) 14.2.0"
+  },
+  "platform": "Linux",
+  "architecture": "x86_64",
+  "blood_available": false,
+  "gpu_utility_available": false,
+  "chromium_command_available": true,
+  "network_used": false
+}
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 0.01s
+     Running unittests src/main.rs (target/debug/build/rage-translator/759db6e18476446b/out/rage_translator-759db6e18476446b)
+
+running 25 tests
+test coach::tests::risk ... ok
+test audio::tests::truncated ... ok
+test coach::tests::scoped_bug ... ok
+test coach::tests::no_phantom_reference ... ok
+test engine::tests::indentation ... ok
+test engine::tests::literal_protection ... ok
+test coach::tests::empty ... ok
+test engine::tests::ambiguity ... ok
+test engine::tests::negation ... ok
+test engine::tests::unicode ... ok
+test engine::tests::number_order ... ok
+test engine::tests::change ... ok
+test engine::tests::timing ... ok
+test intent::tests::same ... ok
+test jobs::tests::initial_live_then_cancelled ... ok
+test transport_syntax_tests::strict_draft_fields ... ok
+test platform::tests::independent_os_entropy ... ok
+test engine::tests::condition_loss ... ok
+test formats::tests::unique_and_known ... ok
+test jobs::tests::replacement_is_distinct ... ok
+test intent::tests::swaps ... ok
+test jobs::tests::clone_shares_signal ... ok
+test transport_syntax_tests::strict_length ... ok
+test config::tests::helper_pins ... ok
+test config::tests::bundled_asr_pinned ... ok
+
+test result: ok. 25 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.62s
+
+     Running tests/guard.rs (target/debug/build/rage-translator/73bdb20d5203298b/out/guard-73bdb20d5203298b)
+
+running 5 tests
+test tests::new_revision_loses_authority ... ok
+test tests::a_gap_blocks_later_passes ... ok
+test tests::no_delivery_after_cancel_or_blur ... ok
+test tests::success_is_reachable_and_terminal ... ok
+test tests::all_reference_transitions ... ok
+
+test result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+   Compiling rage-translator v0.2.0 (/workspace/scratch/5333bf068c3d/candidate)
+    Finished `release` profile [optimized] target(s) in 10.09s
+500 drafts passed, 8 clients. Local HTTP p50 19.78 ms, p95 86.60 ms. Invalid token rejected.
+{
+  "binary": "0.2-dev",
+  "candidate": true,
+  "checks": [
+    {
+      "id": "positive_before",
+      "passed": true
+    },
+    {
+      "id": "wrong_host",
+      "status": "closed",
+      "passed": true
+    },
+    {
+      "id": "missing_host",
+      "status": "closed",
+      "passed": true
+    },
+    {
+      "id": "duplicate_host",
+      "status": "closed",
+      "passed": true
+    },
+    {
+      "id": "duplicate_origin",
+      "status": "closed",
+      "passed": true
+    },
+    {
+      "id": "duplicate_token",
+      "status": "closed",
+      "passed": true
+    },
+    {
+      "id": "duplicate_length",
+      "status": "closed",
+      "passed": true
+    },
+    {
+      "id": "wrong_origin",
+      "status": 403,
+      "passed": true
+    },
+    {
+      "id": "wrong_token",
+      "status": 403,
+      "passed": true
+    },
+    {
+      "id": "transfer_encoding",
+      "status": "closed",
+      "passed": true
+    },
+    {
+      "id": "malformed_header",
+      "status": "closed",
+      "passed": true
+    },
+    {
+      "id": "header_whitespace",
+      "status": "closed",
+      "passed": true
+    },
+    {
+      "id": "huge_header",
+      "status": "closed",
+      "passed": true
+    },
+    {
+      "id": "missing_length",
+      "status": 413,
+      "passed": true
+    },
+    {
+      "id": "huge_length",
+      "status": 413,
+      "passed": true
+    },
+    {
+      "id": "signed_length",
+      "status": 413,
+      "passed": true
+    },
+    {
+      "id": "unknown_target",
+      "status": 422,
+      "passed": true
+    },
+    {
+      "id": "extra_draft_field",
+      "status": 422,
+      "passed": true
+    },
+    {
+      "id": "missing_draft_field",
+      "status": 422,
+      "passed": true
+    },
+    {
+      "id": "truncated_body",
+      "status": "closed",
+      "passed": true
+    },
+    {
+      "id": "invalid_utf8",
+      "status": 422,
+      "passed": true
+    },
+    {
+      "id": "get_with_body",
+      "status": "closed",
+      "passed": true
+    },
+    {
+      "id": "invalid_http_version",
+      "status": "closed",
+      "passed": true
+    },
+    {
+      "id": "saturation_bound",
+      "status": 503,
+      "passed": true
+    },
+    {
+      "id": "recovery_after_saturation",
+      "passed": true
+    }
+  ],
+  "passed": 25,
+  "total": 25,
+  "gate_passed": true
+}
+{
+  "schema": 1,
+  "binary": "0.2-dev",
+  "binary_sha256": "af7c1ba669d114a9e5d599fc80c32c001cc4a64d2b5e8252e6839be18e269d18",
+  "platform": "Linux",
+  "architecture": "x86_64",
+  "scope": "deterministic authenticated localhost HTTP round trip; not AI, ASR or semantic quality",
+  "warmup_passed": true,
+  "scenarios": [
+    {
+      "expected": 100,
+      "completed": 100,
+      "outcomes": {
+        "ok": 100,
+        "wrong": 0,
+        "timeout": 0,
+        "busy": 0,
+        "http_error": 0,
+        "transport_error": 0,
+        "deadline": 0
+      },
+      "p50_ms": 2.895,
+      "p95_ms": 14.747,
+      "p99_ms": 20.617,
+      "p95_limit_ms": 25,
+      "p99_limit_ms": 150,
+      "passed": true,
+      "id": "single",
+      "workers": 1,
+      "elapsed_ms": 515.3,
+      "successful_requests_per_second": 194.06
+    },
+    {
+      "expected": 300,
+      "completed": 300,
+      "outcomes": {
+        "ok": 300,
+        "wrong": 0,
+        "timeout": 0,
+        "busy": 0,
+        "http_error": 0,
+        "transport_error": 0,
+        "deadline": 0
+      },
+      "p50_ms": 22.095,
+      "p95_ms": 91.797,
+      "p99_ms": 115.504,
+      "p95_limit_ms": 25,
+      "p99_limit_ms": 150,
+      "passed": false,
+      "id": "parallel8",
+      "workers": 8,
+      "elapsed_ms": 1305.58,
+      "successful_requests_per_second": 229.78
+    },
+    {
+      "expected": 500,
+      "completed": 500,
+      "outcomes": {
+        "ok": 500,
+        "wrong": 0,
+        "timeout": 0,
+        "busy": 0,
+        "http_error": 0,
+        "transport_error": 0,
+        "deadline": 0
+      },
+      "p50_ms": 63.502,
+      "p95_ms": 263.588,
+      "p99_ms": 384.68,
+      "p95_limit_ms": 75,
+      "p99_limit_ms": 250,
+      "passed": false,
+      "id": "parallel16",
+      "workers": 16,
+      "elapsed_ms": 3315.2,
+      "successful_requests_per_second": 150.82
+    },
+    {
+      "expected": 240,
+      "completed": 240,
+      "outcomes": {
+        "ok": 240,
+        "wrong": 0,
+        "timeout": 0,
+        "busy": 0,
+        "http_error": 0,
+        "transport_error": 0,
+        "deadline": 0
+      },
+      "p50_ms": 9.557,
+      "p95_ms": 26.816,
+      "p99_ms": 33.92,
+      "p95_limit_ms": 75,
+      "p99_limit_ms": 250,
+      "passed": true,
+      "session_lifecycle_passed": true,
+      "id": "session8",
+      "workers": 8,
+      "elapsed_ms": 403.59
+    }
+  ],
+  "gate_passed": false
+}

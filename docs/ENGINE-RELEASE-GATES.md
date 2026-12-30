@@ -1,0 +1,10 @@
+# v0.2.2 engine milestone evidence
+- Signed-pack CLI: seven tests; initial valid-signature test failed with stub, seven passed after implementation. This CLI is offline release tooling, not an activated Rust runtime update system. Requires independent trusted public key and monotonic minimum version from a trusted caller. Production signature authority and rollback persistence not implemented.
+- Model integrity: v0.1 reproduced bad model readiness. Rust candidate checks pinned SHA-256 using Ubuntu sha256sum, rejects nonregular model paths and checks file identity/size/mtime after startup. This mitigates corruption and ordinary local modifications, not a privileged attacker or a malicious racing filesystem. Regression test pending candidate compile.
+- Destructive broad requests: candidate clarifies scope, no auto-execution. The old trainer holdout showed ambiguous destructive prompts slipping into review. Candidate tests not run.
+- Source-level build gate: staged executable promoted only after tests. Rust/Cargo and Blood runtime missing, so native compilation and Blood run remain blocked. Shell syntax checked only.
+- Audio: Node worklet checks for five rates and one gap passed. Not microphone, ASR, GPU or latency qualification.
+- Prompt trainer: four evaluator checks passed; the original binary passed 5/8 on separate lexical holdout. One failure was wording-sensitive, two were broad destructive prompts. No model weights fine-tuned.
+- Styling: user-specified exact #181818 matte background, colors in replaceable CSS theme. Unslop influence: quiet chrome, one accent, no forced design. Attribution in ENGINE-WORK-LEDGER.md.
+Remaining: compiled candidate, true streaming ASR, resident workers, independent semantic verification, target hardware and OS integration, production signing and audit, model training. No 100% rating, no launch certification.
+- Static browser preview: attempted 1280px/390px Playwright test; local Chromium launcher exists but executable is missing, and Playwright browser cache is empty. The rendered visual and responsive checks are not verified. CSS theme directly uses the exact swatch; UI remains replaceable.

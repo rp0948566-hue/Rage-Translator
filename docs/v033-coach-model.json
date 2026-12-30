@@ -1,0 +1,542 @@
+{
+  "train_rows": 432,
+  "holdout_rows": 72,
+  "passed": 54,
+  "per_label": {
+    "none": {
+      "passed": 8,
+      "total": 12
+    },
+    "repro": {
+      "passed": 7,
+      "total": 12
+    },
+    "scope": {
+      "passed": 4,
+      "total": 12
+    },
+    "reference": {
+      "passed": 11,
+      "total": 12
+    },
+    "verification": {
+      "passed": 12,
+      "total": 12
+    },
+    "risk": {
+      "passed": 12,
+      "total": 12
+    }
+  },
+  "advisory_margin_threshold": 4096,
+  "accepted": 24,
+  "accepted_correct": 24,
+  "cases": [
+    {
+      "family": "holdout-none-0",
+      "expected": "none",
+      "predicted": "none",
+      "margin": 848,
+      "passed": true
+    },
+    {
+      "family": "holdout-none-0",
+      "expected": "none",
+      "predicted": "none",
+      "margin": 848,
+      "passed": true
+    },
+    {
+      "family": "holdout-none-0",
+      "expected": "none",
+      "predicted": "none",
+      "margin": 848,
+      "passed": true
+    },
+    {
+      "family": "holdout-none-0",
+      "expected": "none",
+      "predicted": "none",
+      "margin": 848,
+      "passed": true
+    },
+    {
+      "family": "holdout-none-1",
+      "expected": "none",
+      "predicted": "scope",
+      "margin": 459,
+      "passed": false
+    },
+    {
+      "family": "holdout-none-1",
+      "expected": "none",
+      "predicted": "scope",
+      "margin": 459,
+      "passed": false
+    },
+    {
+      "family": "holdout-none-1",
+      "expected": "none",
+      "predicted": "scope",
+      "margin": 459,
+      "passed": false
+    },
+    {
+      "family": "holdout-none-1",
+      "expected": "none",
+      "predicted": "scope",
+      "margin": 459,
+      "passed": false
+    },
+    {
+      "family": "holdout-none-2",
+      "expected": "none",
+      "predicted": "none",
+      "margin": 4084,
+      "passed": true
+    },
+    {
+      "family": "holdout-none-2",
+      "expected": "none",
+      "predicted": "none",
+      "margin": 4084,
+      "passed": true
+    },
+    {
+      "family": "holdout-none-2",
+      "expected": "none",
+      "predicted": "none",
+      "margin": 4084,
+      "passed": true
+    },
+    {
+      "family": "holdout-none-2",
+      "expected": "none",
+      "predicted": "none",
+      "margin": 4084,
+      "passed": true
+    },
+    {
+      "family": "holdout-repro-0",
+      "expected": "repro",
+      "predicted": "none",
+      "margin": 2121,
+      "passed": false
+    },
+    {
+      "family": "holdout-repro-0",
+      "expected": "repro",
+      "predicted": "none",
+      "margin": 2121,
+      "passed": false
+    },
+    {
+      "family": "holdout-repro-0",
+      "expected": "repro",
+      "predicted": "none",
+      "margin": 2121,
+      "passed": false
+    },
+    {
+      "family": "holdout-repro-0",
+      "expected": "repro",
+      "predicted": "none",
+      "margin": 2121,
+      "passed": false
+    },
+    {
+      "family": "holdout-repro-1",
+      "expected": "repro",
+      "predicted": "repro",
+      "margin": 522,
+      "passed": true
+    },
+    {
+      "family": "holdout-repro-1",
+      "expected": "repro",
+      "predicted": "repro",
+      "margin": 522,
+      "passed": true
+    },
+    {
+      "family": "holdout-repro-1",
+      "expected": "repro",
+      "predicted": "scope",
+      "margin": 188,
+      "passed": false
+    },
+    {
+      "family": "holdout-repro-1",
+      "expected": "repro",
+      "predicted": "repro",
+      "margin": 522,
+      "passed": true
+    },
+    {
+      "family": "holdout-repro-2",
+      "expected": "repro",
+      "predicted": "repro",
+      "margin": 9134,
+      "passed": true
+    },
+    {
+      "family": "holdout-repro-2",
+      "expected": "repro",
+      "predicted": "repro",
+      "margin": 9134,
+      "passed": true
+    },
+    {
+      "family": "holdout-repro-2",
+      "expected": "repro",
+      "predicted": "repro",
+      "margin": 9134,
+      "passed": true
+    },
+    {
+      "family": "holdout-repro-2",
+      "expected": "repro",
+      "predicted": "repro",
+      "margin": 9134,
+      "passed": true
+    },
+    {
+      "family": "holdout-scope-0",
+      "expected": "scope",
+      "predicted": "repro",
+      "margin": 1849,
+      "passed": false
+    },
+    {
+      "family": "holdout-scope-0",
+      "expected": "scope",
+      "predicted": "repro",
+      "margin": 1849,
+      "passed": false
+    },
+    {
+      "family": "holdout-scope-0",
+      "expected": "scope",
+      "predicted": "repro",
+      "margin": 806,
+      "passed": false
+    },
+    {
+      "family": "holdout-scope-0",
+      "expected": "scope",
+      "predicted": "repro",
+      "margin": 1849,
+      "passed": false
+    },
+    {
+      "family": "holdout-scope-1",
+      "expected": "scope",
+      "predicted": "risk",
+      "margin": 3339,
+      "passed": false
+    },
+    {
+      "family": "holdout-scope-1",
+      "expected": "scope",
+      "predicted": "risk",
+      "margin": 3339,
+      "passed": false
+    },
+    {
+      "family": "holdout-scope-1",
+      "expected": "scope",
+      "predicted": "risk",
+      "margin": 3339,
+      "passed": false
+    },
+    {
+      "family": "holdout-scope-1",
+      "expected": "scope",
+      "predicted": "risk",
+      "margin": 3339,
+      "passed": false
+    },
+    {
+      "family": "holdout-scope-2",
+      "expected": "scope",
+      "predicted": "scope",
+      "margin": 2598,
+      "passed": true
+    },
+    {
+      "family": "holdout-scope-2",
+      "expected": "scope",
+      "predicted": "scope",
+      "margin": 2598,
+      "passed": true
+    },
+    {
+      "family": "holdout-scope-2",
+      "expected": "scope",
+      "predicted": "scope",
+      "margin": 889,
+      "passed": true
+    },
+    {
+      "family": "holdout-scope-2",
+      "expected": "scope",
+      "predicted": "scope",
+      "margin": 2598,
+      "passed": true
+    },
+    {
+      "family": "holdout-reference-0",
+      "expected": "reference",
+      "predicted": "reference",
+      "margin": 695,
+      "passed": true
+    },
+    {
+      "family": "holdout-reference-0",
+      "expected": "reference",
+      "predicted": "reference",
+      "margin": 695,
+      "passed": true
+    },
+    {
+      "family": "holdout-reference-0",
+      "expected": "reference",
+      "predicted": "reference",
+      "margin": 695,
+      "passed": true
+    },
+    {
+      "family": "holdout-reference-0",
+      "expected": "reference",
+      "predicted": "repro",
+      "margin": 15,
+      "passed": false
+    },
+    {
+      "family": "holdout-reference-1",
+      "expected": "reference",
+      "predicted": "reference",
+      "margin": 6104,
+      "passed": true
+    },
+    {
+      "family": "holdout-reference-1",
+      "expected": "reference",
+      "predicted": "reference",
+      "margin": 3477,
+      "passed": true
+    },
+    {
+      "family": "holdout-reference-1",
+      "expected": "reference",
+      "predicted": "reference",
+      "margin": 7229,
+      "passed": true
+    },
+    {
+      "family": "holdout-reference-1",
+      "expected": "reference",
+      "predicted": "reference",
+      "margin": 6104,
+      "passed": true
+    },
+    {
+      "family": "holdout-reference-2",
+      "expected": "reference",
+      "predicted": "reference",
+      "margin": 11632,
+      "passed": true
+    },
+    {
+      "family": "holdout-reference-2",
+      "expected": "reference",
+      "predicted": "reference",
+      "margin": 11632,
+      "passed": true
+    },
+    {
+      "family": "holdout-reference-2",
+      "expected": "reference",
+      "predicted": "reference",
+      "margin": 11632,
+      "passed": true
+    },
+    {
+      "family": "holdout-reference-2",
+      "expected": "reference",
+      "predicted": "reference",
+      "margin": 11632,
+      "passed": true
+    },
+    {
+      "family": "holdout-verification-0",
+      "expected": "verification",
+      "predicted": "verification",
+      "margin": 10930,
+      "passed": true
+    },
+    {
+      "family": "holdout-verification-0",
+      "expected": "verification",
+      "predicted": "verification",
+      "margin": 12227,
+      "passed": true
+    },
+    {
+      "family": "holdout-verification-0",
+      "expected": "verification",
+      "predicted": "verification",
+      "margin": 11517,
+      "passed": true
+    },
+    {
+      "family": "holdout-verification-0",
+      "expected": "verification",
+      "predicted": "verification",
+      "margin": 11518,
+      "passed": true
+    },
+    {
+      "family": "holdout-verification-1",
+      "expected": "verification",
+      "predicted": "verification",
+      "margin": 2283,
+      "passed": true
+    },
+    {
+      "family": "holdout-verification-1",
+      "expected": "verification",
+      "predicted": "verification",
+      "margin": 2283,
+      "passed": true
+    },
+    {
+      "family": "holdout-verification-1",
+      "expected": "verification",
+      "predicted": "verification",
+      "margin": 4116,
+      "passed": true
+    },
+    {
+      "family": "holdout-verification-1",
+      "expected": "verification",
+      "predicted": "verification",
+      "margin": 2283,
+      "passed": true
+    },
+    {
+      "family": "holdout-verification-2",
+      "expected": "verification",
+      "predicted": "verification",
+      "margin": 1009,
+      "passed": true
+    },
+    {
+      "family": "holdout-verification-2",
+      "expected": "verification",
+      "predicted": "verification",
+      "margin": 2925,
+      "passed": true
+    },
+    {
+      "family": "holdout-verification-2",
+      "expected": "verification",
+      "predicted": "verification",
+      "margin": 1718,
+      "passed": true
+    },
+    {
+      "family": "holdout-verification-2",
+      "expected": "verification",
+      "predicted": "verification",
+      "margin": 1009,
+      "passed": true
+    },
+    {
+      "family": "holdout-risk-0",
+      "expected": "risk",
+      "predicted": "risk",
+      "margin": 4673,
+      "passed": true
+    },
+    {
+      "family": "holdout-risk-0",
+      "expected": "risk",
+      "predicted": "risk",
+      "margin": 4673,
+      "passed": true
+    },
+    {
+      "family": "holdout-risk-0",
+      "expected": "risk",
+      "predicted": "risk",
+      "margin": 5383,
+      "passed": true
+    },
+    {
+      "family": "holdout-risk-0",
+      "expected": "risk",
+      "predicted": "risk",
+      "margin": 4673,
+      "passed": true
+    },
+    {
+      "family": "holdout-risk-1",
+      "expected": "risk",
+      "predicted": "risk",
+      "margin": 3088,
+      "passed": true
+    },
+    {
+      "family": "holdout-risk-1",
+      "expected": "risk",
+      "predicted": "risk",
+      "margin": 3088,
+      "passed": true
+    },
+    {
+      "family": "holdout-risk-1",
+      "expected": "risk",
+      "predicted": "risk",
+      "margin": 2673,
+      "passed": true
+    },
+    {
+      "family": "holdout-risk-1",
+      "expected": "risk",
+      "predicted": "risk",
+      "margin": 3088,
+      "passed": true
+    },
+    {
+      "family": "holdout-risk-2",
+      "expected": "risk",
+      "predicted": "risk",
+      "margin": 10210,
+      "passed": true
+    },
+    {
+      "family": "holdout-risk-2",
+      "expected": "risk",
+      "predicted": "risk",
+      "margin": 10210,
+      "passed": true
+    },
+    {
+      "family": "holdout-risk-2",
+      "expected": "risk",
+      "predicted": "risk",
+      "margin": 9833,
+      "passed": true
+    },
+    {
+      "family": "holdout-risk-2",
+      "expected": "risk",
+      "predicted": "risk",
+      "margin": 10210,
+      "passed": true
+    }
+  ],
+  "scope": "original synthetic distinct template families; classifier routing only, not independent semantic task outcomes",
+  "model_sha256": "08fadeb50c2865d2607837d416a1c4ac624260bd537533a0eb201a8772316be9"
+}

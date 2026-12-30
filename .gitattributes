@@ -1,0 +1,10 @@
+# Keep exact bytes across OSes; pinned hashes and original line endings matter.
+* -text
+*.bin binary
+*.gguf binary
+*.png binary
+*.ico binary
+*.wav binary
+*.woff binary
+*.pdf binary
+*.gz binary

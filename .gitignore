@@ -1,0 +1,25 @@
+# Build outputs and local state
+/target/
+/windows-release/
+/.build-verify.*/
+**/__pycache__/
+*.pyc
+*.part
+/bin/rage-translator
+/bin/rage-translator.exe
+/bin/rage-translator.new
+/bin/rage-translator.exe.new
+/models/qwen.gguf
+/models/ggml-base.bin
+/models/ggml-small-q5_1.bin
+/models/.asr.*
+.env
+.env.*
+*.pem
+*.key
+*.pfx
+*.p12
+*.crt
+*.kdbx
+*.zip
+*.bundle

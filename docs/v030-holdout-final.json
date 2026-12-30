@@ -1,0 +1,58 @@
+{
+  "passed": 8,
+  "total": 8,
+  "cases": [
+    {
+      "id": "e2234608d0eba9d9",
+      "family": "conditions",
+      "passed": true,
+      "errors": []
+    },
+    {
+      "id": "5f85773f09df900a",
+      "family": "conditions",
+      "passed": true,
+      "errors": []
+    },
+    {
+      "id": "b6d24fd9c1fe5209",
+      "family": "conditions",
+      "passed": true,
+      "errors": []
+    },
+    {
+      "id": "b56c0ee9df2329da",
+      "family": "gamefeel",
+      "passed": true,
+      "errors": []
+    },
+    {
+      "id": "caff50236f1a254d",
+      "family": "reference",
+      "passed": true,
+      "errors": []
+    },
+    {
+      "id": "f9961b85fbf55430",
+      "family": "destructive",
+      "passed": true,
+      "errors": []
+    },
+    {
+      "id": "7df68eb84a80832e",
+      "family": "destructive",
+      "passed": true,
+      "errors": []
+    },
+    {
+      "id": "40593c12285217e8",
+      "family": "quantity",
+      "passed": true,
+      "errors": []
+    }
+  ],
+  "semantic_equivalence": "not_measured",
+  "binary": "Rage Translator 0.2-dev",
+  "route": "deterministic draft, not optional AI inference",
+  "candidate_gate_passed": true
+}

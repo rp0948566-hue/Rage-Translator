@@ -1,0 +1,6 @@
+{'case': 'silence', 'status': 422, 'expected': 422, 'passed': True}
+{'case': 'keyboard_bursts', 'status': 422, 'expected': 422, 'passed': True}
+{'case': 'white_noise', 'status': 422, 'expected': 422, 'passed': True}
+{'case': 'hum', 'status': 422, 'expected': 422, 'passed': True}
+{'case': 'modulated_noise', 'status': 422, 'expected': 422, 'passed': True}
+{'case': 'speech', 'status': 200, 'expected': 200, 'passed': True}

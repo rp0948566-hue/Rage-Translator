@@ -1,0 +1,23 @@
+{
+  "ready": false,
+  "missing": [
+    "rustc",
+    "cargo"
+  ],
+  "incompatible": [],
+  "versions": {
+    "rustc": null,
+    "cargo": null,
+    "node": "v24.24.0",
+    "python3": "Python 3.12.16",
+    "openssl": "OpenSSL 3.5.10 1 Dec 2026 (Library: OpenSSL 3.5.10 1 Dec 2026)",
+    "sha256sum": "sha256sum (GNU coreutils) 9.7",
+    "gcc": "gcc (Debian 14.2.0-19) 14.2.0"
+  },
+  "platform": "Linux",
+  "architecture": "x86_64",
+  "blood_available": false,
+  "gpu_utility_available": false,
+  "chromium_command_available": true,
+  "network_used": false
+}

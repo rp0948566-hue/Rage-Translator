@@ -1,0 +1,104 @@
+{
+  "schema": 1,
+  "binary": "0.2-dev",
+  "binary_sha256": "cc99b54b702358cb5600e00b7904cafa30f81090f8a526a2425298164594809f",
+  "platform": "Linux",
+  "architecture": "x86_64",
+  "scope": "deterministic authenticated localhost HTTP round trip; not AI, ASR or semantic quality",
+  "warmup_passed": true,
+  "scenarios": [
+    {
+      "expected": 100,
+      "completed": 100,
+      "outcomes": {
+        "ok": 100,
+        "wrong": 0,
+        "timeout": 0,
+        "busy": 0,
+        "http_error": 0,
+        "transport_error": 0,
+        "deadline": 0
+      },
+      "p50_ms": 0.315,
+      "p95_ms": 0.721,
+      "p99_ms": 1.41,
+      "p95_limit_ms": 25,
+      "p99_limit_ms": 150,
+      "passed": true,
+      "id": "single",
+      "workers": 1,
+      "elapsed_ms": 44.7,
+      "successful_requests_per_second": 2237.3
+    },
+    {
+      "expected": 300,
+      "completed": 300,
+      "outcomes": {
+        "ok": 300,
+        "wrong": 0,
+        "timeout": 0,
+        "busy": 0,
+        "http_error": 0,
+        "transport_error": 0,
+        "deadline": 0
+      },
+      "p50_ms": 4.24,
+      "p95_ms": 8.694,
+      "p99_ms": 12.081,
+      "p95_limit_ms": 25,
+      "p99_limit_ms": 150,
+      "passed": true,
+      "id": "parallel8",
+      "workers": 8,
+      "elapsed_ms": 186.24,
+      "successful_requests_per_second": 1610.8
+    },
+    {
+      "expected": 500,
+      "completed": 500,
+      "outcomes": {
+        "ok": 500,
+        "wrong": 0,
+        "timeout": 0,
+        "busy": 0,
+        "http_error": 0,
+        "transport_error": 0,
+        "deadline": 0
+      },
+      "p50_ms": 8.01,
+      "p95_ms": 15.936,
+      "p99_ms": 19.766,
+      "p95_limit_ms": 75,
+      "p99_limit_ms": 250,
+      "passed": true,
+      "id": "parallel16",
+      "workers": 16,
+      "elapsed_ms": 290.23,
+      "successful_requests_per_second": 1722.75
+    },
+    {
+      "expected": 240,
+      "completed": 240,
+      "outcomes": {
+        "ok": 240,
+        "wrong": 0,
+        "timeout": 0,
+        "busy": 0,
+        "http_error": 0,
+        "transport_error": 0,
+        "deadline": 0
+      },
+      "p50_ms": 4.177,
+      "p95_ms": 7.591,
+      "p99_ms": 8.358,
+      "p95_limit_ms": 75,
+      "p99_limit_ms": 250,
+      "passed": true,
+      "session_lifecycle_passed": true,
+      "id": "session8",
+      "workers": 8,
+      "elapsed_ms": 146.14
+    }
+  ],
+  "gate_passed": true
+}

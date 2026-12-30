@@ -1,0 +1,61 @@
+   Compiling rage-translator v0.2.0 (/workspace/scratch/5333bf068c3d/candidate)
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 2.64s
+     Running unittests src/main.rs (target/debug/build/rage-translator/759db6e18476446b/out/rage_translator-759db6e18476446b)
+
+running 42 tests
+test audio::tests::truncated ... ok
+test coach::tests::empty ... ok
+test coach::tests::no_phantom_reference ... ok
+test coach::tests::risk ... ok
+test coach_model::tests::short_abstains ... ok
+test denoise::tests::fft_roundtrip ... ok
+test coach::tests::scoped_bug ... ok
+test audio::evidence_tests::modulation_retained ... ok
+test engine::tests::apostrophes ... ok
+test engine::tests::ambiguity ... ok
+test engine::tests::change ... ok
+test engine::tests::condition_loss ... ok
+test engine::tests::indentation ... ok
+test engine::tests::broad_scope ... ok
+test engine::tests::number_order ... ok
+test engine::tests::timing ... ok
+test engine::tests::unicode ... ok
+test formats::tests::unique_and_known ... ok
+test intent::tests::ordered_clauses ... ok
+test intent::tests::proposals_are_not_approvals ... ok
+test intent::tests::same ... ok
+test engine::tests::literal_protection ... ok
+test engine::tests::negation ... ok
+test intent::tests::unprotected_intent ... ok
+test intent::tests::swaps ... ok
+test jobs::tests::clone_shares_signal ... ok
+test jobs::tests::initial_live_then_cancelled ... ok
+test jobs::tests::replacement_is_distinct ... ok
+test platform::tests::independent_os_entropy ... ok
+test transport_syntax_tests::strict_draft_fields ... ok
+test voice_stream::tests::cancellation_lease ... ok
+test transport_syntax_tests::strict_length ... ok
+test voice_stream::tests::sequence_and_length ... ok
+test voice_stream::tests::missing_tail ... ok
+test voice_stream::tests::unstable_hypothesis ... ok
+test audio::evidence_tests::stationary_and_silence ... ok
+test voice_stream::tests::limit ... ok
+test coach_model::tests::frozen_python_rust_parity ... ok
+test config::tests::helper_pins ... ok
+test denoise::tests::stationary_noise_reduction ... ok
+test config::tests::bundled_asr_pinned ... ok
+test denoise::tests::bounded_and_silence ... ok
+
+test result: ok. 42 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.64s
+
+     Running tests/guard.rs (target/debug/build/rage-translator/73bdb20d5203298b/out/guard-73bdb20d5203298b)
+
+running 5 tests
+test tests::new_revision_loses_authority ... ok
+test tests::all_reference_transitions ... ok
+test tests::a_gap_blocks_later_passes ... ok
+test tests::no_delivery_after_cancel_or_blur ... ok
+test tests::success_is_reachable_and_terminal ... ok
+
+test result: ok. 5 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+

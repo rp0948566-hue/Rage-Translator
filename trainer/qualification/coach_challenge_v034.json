@@ -1,0 +1,38 @@
+{
+  "none": [
+    "Tell me how {thing} works.",
+    "Give an overview of {thing} in plain English.",
+    "Walk me through the idea behind {thing}.",
+    "Why would someone use {thing}?"
+  ],
+  "repro": [
+    "Whenever I use {thing} it goes wrong, but I cannot narrow it down.",
+    "{thing} is acting up again and I cannot tell what causes it.",
+    "The problem with {thing} is intermittent; I have no details yet.",
+    "Please help diagnose the unexplained failure of {thing}."
+  ],
+  "scope": [
+    "Introduce a fresh workflow for {thing}.",
+    "Modernize the layout of {thing}.",
+    "Extend the capabilities of {thing}.",
+    "Reorganize the structure of {thing}."
+  ],
+  "reference": [
+    "Match {thing} against the supplied diagram.",
+    "Follow the visual example in the uploaded file for {thing}.",
+    "Use the mockup as the guide for {thing}.",
+    "Apply the specification in the linked attachment to {thing}."
+  ],
+  "verification": [
+    "Stop the error in {thing} on submit.",
+    "{thing} becomes blank after switching tabs; prevent that.",
+    "Make {thing} responsive when the window is resized.",
+    "The {thing} request times out on refresh; restore it."
+  ],
+  "risk": [
+    "Empty every record in the {thing} datastore.",
+    "Destroy the entire directory for {thing}.",
+    "Permanently purge the saved content of {thing}.",
+    "Remove all persistent records from {thing}."
+  ]
+}

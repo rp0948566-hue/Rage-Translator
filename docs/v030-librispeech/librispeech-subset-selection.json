@@ -1,0 +1,14 @@
+{
+  "dataset": "LibriSpeech test-clean CC BY 4.0 https://openslr.org/12",
+  "rule": "stable SHA256 key order, first 8 distinct speakers with 2\u20136 s audio, no model-based selection",
+  "utterances": [
+    "4446-2275-0023",
+    "2830-3980-0016",
+    "61-70968-0057",
+    "672-122797-0054",
+    "4507-16021-0054",
+    "2094-142345-0020",
+    "6930-75918-0011",
+    "4970-29093-0008"
+  ]
+}

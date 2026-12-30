@@ -1,0 +1,27 @@
+..F..F.
+======================================================================
+FAIL: test_mutation_during_verification_denied (__main__.WindowsBuildTests.test_mutation_during_verification_denied)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/5333bf068c3d/candidate/tests/test_windows_build.py", line 33, in test_mutation_during_verification_denied
+    with self.assertRaises(RuntimeError):w.promote(new,out,mutate)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: RuntimeError not raised
+
+======================================================================
+FAIL: test_source_mutation_does_not_change_tested_snapshot (__main__.WindowsBuildTests.test_source_mutation_does_not_change_tested_snapshot)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/5333bf068c3d/candidate/tests/test_windows_build.py", line 43, in test_source_mutation_does_not_change_tested_snapshot
+    w.promote(new,out,mutate_source)
+  File "/workspace/scratch/5333bf068c3d/candidate/release/windows_build.py", line 38, in promote
+    if not verify(source):raise RuntimeError("Windows native smoke test failed; previous executable retained.")
+           ^^^^^^^^^^^^^^
+  File "/workspace/scratch/5333bf068c3d/candidate/tests/test_windows_build.py", line 39, in mutate_source
+    self.assertNotEqual(path,new)
+AssertionError: PosixPath('/tmp/tmpn11t3hva/new.exe') == PosixPath('/tmp/tmpn11t3hva/new.exe')
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.008s
+
+FAILED (failures=2)

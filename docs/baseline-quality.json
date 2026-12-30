@@ -1,0 +1,190 @@
+{
+  "binary": "Rage Translator 0.1",
+  "test_kind": "deterministic content assertions, not semantic or human ratings",
+  "passed": 22,
+  "total": 26,
+  "not_executed_cases": [
+    "RT16",
+    "RT25",
+    "RT29",
+    "RT30",
+    "RT31",
+    "RT32",
+    "RT33",
+    "RT34",
+    "RT35",
+    "RT36",
+    "RT37",
+    "RT38",
+    "RT39",
+    "RT40"
+  ],
+  "cases": [
+    {
+      "id": "RT01",
+      "pass": true,
+      "failures": [],
+      "ms": 0.87
+    },
+    {
+      "id": "RT02",
+      "pass": true,
+      "failures": [],
+      "ms": 0.62
+    },
+    {
+      "id": "RT03",
+      "pass": false,
+      "failures": [
+        "missing 'gravity unchanged'",
+        "forbidden '200 ms'",
+        "wrong clarification state"
+      ],
+      "ms": 0.37
+    },
+    {
+      "id": "RT04",
+      "pass": true,
+      "failures": [],
+      "ms": 0.3
+    },
+    {
+      "id": "RT05",
+      "pass": true,
+      "failures": [],
+      "ms": 0.99
+    },
+    {
+      "id": "RT06",
+      "pass": true,
+      "failures": [],
+      "ms": 1.46
+    },
+    {
+      "id": "RT07",
+      "pass": true,
+      "failures": [],
+      "ms": 0.98
+    },
+    {
+      "id": "RT08",
+      "pass": true,
+      "failures": [],
+      "ms": 1.41
+    },
+    {
+      "id": "RT09",
+      "pass": true,
+      "failures": [],
+      "ms": 0.41
+    },
+    {
+      "id": "RT10",
+      "pass": false,
+      "failures": [
+        "forbidden '3000'"
+      ],
+      "ms": 0.35
+    },
+    {
+      "id": "RT11",
+      "pass": true,
+      "failures": [],
+      "ms": 0.65
+    },
+    {
+      "id": "RT12",
+      "pass": true,
+      "failures": [],
+      "ms": 0.31
+    },
+    {
+      "id": "RT13",
+      "pass": true,
+      "failures": [],
+      "ms": 0.26
+    },
+    {
+      "id": "RT14",
+      "pass": true,
+      "failures": [],
+      "ms": 0.22
+    },
+    {
+      "id": "RT15",
+      "pass": true,
+      "failures": [],
+      "ms": 0.26
+    },
+    {
+      "id": "RT17",
+      "pass": true,
+      "failures": [],
+      "ms": 0.51
+    },
+    {
+      "id": "RT18",
+      "pass": true,
+      "failures": [],
+      "ms": 0.56
+    },
+    {
+      "id": "RT19",
+      "pass": true,
+      "failures": [],
+      "ms": 0.58
+    },
+    {
+      "id": "RT20",
+      "pass": false,
+      "failures": [
+        "wrong clarification state"
+      ],
+      "ms": 0.47
+    },
+    {
+      "id": "RT21",
+      "pass": true,
+      "failures": [],
+      "ms": 0.34
+    },
+    {
+      "id": "RT22",
+      "pass": true,
+      "failures": [],
+      "ms": 0.29
+    },
+    {
+      "id": "RT23",
+      "pass": false,
+      "failures": [
+        "wrong clarification state"
+      ],
+      "ms": 0.35
+    },
+    {
+      "id": "RT24",
+      "pass": true,
+      "failures": [],
+      "ms": 0.3
+    },
+    {
+      "id": "RT26",
+      "pass": true,
+      "failures": [],
+      "ms": 0.29
+    },
+    {
+      "id": "RT27",
+      "pass": true,
+      "failures": [],
+      "ms": 0.43
+    },
+    {
+      "id": "RT28",
+      "pass": true,
+      "failures": [],
+      "ms": 0.58
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+namespace runtime
+
+// Independently implemented delivery authorization. Receives only revision
+// identifiers and flags, never prompt text, credentials or audio.
+priv fn permit(current: str, checked: str, approved: str, sealed: str, ticket: str, pending: str, expired: str) -> bool {
+    if current.is_empty() || current.len() > 20 || current.byte(0) == 48 { return false }
+    for c in current.chars() {
+        if c < 48 || c > 57 { return false }
+    }
+    if current.len() == 20 {
+        let max = "18446744073709551615"
+        for i in 0..20 {
+            if current.byte(i) > max.byte(i) { return false }
+            if current.byte(i) < max.byte(i) { break }
+        }
+    }
+    if current != checked || current != approved { return false }
+    if sealed != "1" || ticket != "1" { return false }
+    if pending != "0" || expired != "0" { return false }
+    true
+}
+
+pub fn main() -> u8 {
+    provide { std.sys.Host } {
+        let a = std.os.args()
+        if a.len() != 7 { return 2 }
+        if permit(a[0], a[1], a[2], a[3], a[4], a[5], a[6]) { return 0 }
+        1
+    }
+}
+
+test "matching and sealed" { assert permit("1","1","1","1","1","0","0") }
+test "stale checked revision" { assert !permit("2","1","2","1","1","0","0") }
+test "stale approved revision" { assert !permit("2","2","1","1","1","0","0") }
+test "unsealed" { assert !permit("2","2","2","0","1","0","0") }
+test "wrong ticket" { assert !permit("2","2","2","1","0","0","0") }
+test "pending" { assert !permit("2","2","2","1","1","1","0") }
+test "expired" { assert !permit("2","2","2","1","1","0","1") }
+test "malformed flag" { assert !permit("2","2","2","1","1","false","0") }
+test "zero revision" { assert !permit("0","0","0","1","1","0","0") }
+
+test "malformed revision" { assert !permit("foo","foo","foo","1","1","0","0") }
+test "overflow revision" { assert !permit("18446744073709551616","18446744073709551616","18446744073709551616","1","1","0","0") }

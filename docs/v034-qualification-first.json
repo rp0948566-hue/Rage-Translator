@@ -1,0 +1,145 @@
+{
+  "schema": 1,
+  "source_sha256": "5529e5eb7799d9b4b1edf93405e96d83e882698d40571824dce9fd8d79a4df43",
+  "new_binary_sha256": null,
+  "binary_retained": false,
+  "checks": [
+    {
+      "id": "signed_pack_checks",
+      "status": "pass",
+      "exit_code": 0,
+      "duration_ms": 623
+    },
+    {
+      "id": "toolchain_doctor_checks",
+      "status": "pass",
+      "exit_code": 0,
+      "duration_ms": 168
+    },
+    {
+      "id": "audio_worklet_checks",
+      "status": "pass",
+      "exit_code": 0,
+      "duration_ms": 822
+    },
+    {
+      "id": "trainer_evaluator_checks",
+      "status": "pass",
+      "exit_code": 0,
+      "duration_ms": 66
+    },
+    {
+      "id": "qualification_checks",
+      "status": "pass",
+      "exit_code": 0,
+      "duration_ms": 1073
+    },
+    {
+      "id": "holdout_gate_checks",
+      "status": "pass",
+      "exit_code": 0,
+      "duration_ms": 166
+    },
+    {
+      "id": "distribution_checks",
+      "status": "pass",
+      "exit_code": 0,
+      "duration_ms": 166
+    },
+    {
+      "id": "windows_build_checks",
+      "status": "pass",
+      "exit_code": 0,
+      "duration_ms": 218
+    },
+    {
+      "id": "transport_harness_checks",
+      "status": "pass",
+      "exit_code": 0,
+      "duration_ms": 116
+    },
+    {
+      "id": "signed_update_checks",
+      "status": "pass",
+      "exit_code": 0,
+      "duration_ms": 1676
+    },
+    {
+      "id": "profile_registry_checks",
+      "status": "pass",
+      "exit_code": 0,
+      "duration_ms": 166
+    },
+    {
+      "id": "performance_harness_checks",
+      "status": "pass",
+      "exit_code": 0,
+      "duration_ms": 166
+    },
+    {
+      "id": "blood_reference_checks",
+      "status": "pass",
+      "exit_code": 0,
+      "duration_ms": 90674
+    },
+    {
+      "id": "toolchain_ready",
+      "status": "pass",
+      "exit_code": 0,
+      "duration_ms": 218
+    },
+    {
+      "id": "native_build",
+      "status": "fail",
+      "exit_code": 1,
+      "duration_ms": 20868
+    },
+    {
+      "id": "coach_holdout",
+      "status": "blocked",
+      "reason": "Fresh native build required."
+    },
+    {
+      "id": "blood_runtime",
+      "status": "blocked",
+      "reason": "Fresh native build required."
+    },
+    {
+      "id": "semantic_quality",
+      "status": "blocked",
+      "reason": "73 local synthetic prompt regression assertions across two suites; independently blinded end-to-end semantic and adversarial evaluations still unavailable."
+    },
+    {
+      "id": "streaming_voice",
+      "status": "blocked",
+      "reason": "Persistent model-loaded local worker, neural voice-activity abstention, rolling previews, capture-preserving contention retry and paired noise benchmark implemented; continuous incremental decoder, physical-acoustic and competing-speaker qualification still unavailable."
+    },
+    {
+      "id": "target_gpu_latency",
+      "status": "blocked",
+      "reason": "Resident GPU inference, resource pressure and sustained target-laptop latency unverified."
+    },
+    {
+      "id": "cross_platform_adapters",
+      "status": "blocked",
+      "reason": "Native Linux, Windows, macOS and editor adapter qualification incomplete."
+    },
+    {
+      "id": "security_audit",
+      "status": "blocked",
+      "reason": "Signed Linux archive verification, publisher binding and monotonic rollback controls implemented; independent audit, production publisher key provisioning and platform hardening incomplete."
+    },
+    {
+      "id": "training",
+      "status": "blocked",
+      "reason": "Rust advisory classifier now has reproducible training and frozen synthetic challenge checks; independent licensed real-world evaluation and generative model qualification remain unavailable."
+    },
+    {
+      "id": "packaging",
+      "status": "blocked",
+      "reason": "Linux development and locally signed installer regressions pass; production publisher signing and native Windows/macOS installation remain unqualified."
+    }
+  ],
+  "release_ready": false,
+  "scope": "Local diagnostic, not a signature or production attestation."
+}

@@ -1,0 +1,85 @@
+{
+  "end_to_end_wer": 0.039473684210526314,
+  "speech_coverage": 1.0,
+  "accepted_speech_wer": 0.039473684210526314,
+  "noise_safe_abstentions": 0,
+  "noise_cases": 0,
+  "cases": [
+    {
+      "fixture": 0,
+      "status": 200,
+      "seconds": 4.495495090000077,
+      "audio_seconds": 3.805,
+      "word_errors": 0,
+      "reference_words": 10,
+      "noise_hallucination": false
+    },
+    {
+      "fixture": 1,
+      "status": 200,
+      "seconds": 4.4302063919999455,
+      "audio_seconds": 2.37,
+      "word_errors": 0,
+      "reference_words": 6,
+      "noise_hallucination": false
+    },
+    {
+      "fixture": 2,
+      "status": 200,
+      "seconds": 4.508131367000033,
+      "audio_seconds": 5.065,
+      "word_errors": 3,
+      "reference_words": 14,
+      "noise_hallucination": false
+    },
+    {
+      "fixture": 3,
+      "status": 200,
+      "seconds": 4.294113814999946,
+      "audio_seconds": 4.25,
+      "word_errors": 0,
+      "reference_words": 8,
+      "noise_hallucination": false
+    },
+    {
+      "fixture": 4,
+      "status": 200,
+      "seconds": 4.221019191999858,
+      "audio_seconds": 4.315,
+      "word_errors": 0,
+      "reference_words": 7,
+      "noise_hallucination": false
+    },
+    {
+      "fixture": 5,
+      "status": 200,
+      "seconds": 4.016465430999915,
+      "audio_seconds": 2.435,
+      "word_errors": 0,
+      "reference_words": 11,
+      "noise_hallucination": false
+    },
+    {
+      "fixture": 6,
+      "status": 200,
+      "seconds": 3.9614544319999823,
+      "audio_seconds": 3.195,
+      "word_errors": 0,
+      "reference_words": 10,
+      "noise_hallucination": false
+    },
+    {
+      "fixture": 7,
+      "status": 200,
+      "seconds": 4.185375079000096,
+      "audio_seconds": 3.58,
+      "word_errors": 0,
+      "reference_words": 10,
+      "noise_hallucination": false
+    }
+  ],
+  "successful": 8,
+  "total": 8,
+  "streaming_partial_latency": "unmeasured",
+  "target_gpu": "unverified"
+}

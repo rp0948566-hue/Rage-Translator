@@ -1,0 +1,48 @@
+name: Development checks
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: development-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  linux-text:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+        with:
+          persist-credentials: false
+      - name: Verify snapshot integrity
+        run: python3 scripts/update_manifest.py --check
+      - name: Rust checks and fresh executable
+        run: |
+          cargo test --locked --offline
+          cargo build --locked --release --offline
+          cp target/release/rage-translator bin/
+      - name: Text regression and adapter checks
+        run: |
+          python3 tests/cli_adapter.py
+          python3 tests/intent_keywords.py --report /tmp/intent-keywords.json
+          python3 tests/prompt_regressions.py --report /tmp/prompt-regressions.json
+          python3 tests/prompt_regressions.py --suite trainer/qualification/prompt_multilingual_v034.json --report /tmp/multilingual.json
+          node --check ui/app.js
+          node tests/audio_worklet.js
+  windows-native:
+    runs-on: windows-2022
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+        with:
+          persist-credentials: false
+      - name: Verify snapshot and builder unit tests
+        run: |
+          python scripts/update_manifest.py --check
+          python tests/test_windows_build.py
+      - name: Native Windows development build and smoke tests
+        run: python release/windows_build.py
